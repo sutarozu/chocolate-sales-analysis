@@ -1,0 +1,1095 @@
+sales_person,country,product,date,amount,boxes_shipped,month,amount_per_box
+Jehu Rudeforth,UK,Mint Chip Choco,2022-01-04,5320.0,180,1,29.555555555555557
+Van Tuxwell,India,85% Dark Bars,2022-08-01,7896.0,94,8,84.0
+Gigi Bohling,India,Peanut Butter Cubes,2022-07-07,4501.0,91,7,49.46153846153846
+Jan Morforth,Australia,Peanut Butter Cubes,2022-04-27,12726.0,342,4,37.21052631578947
+Jehu Rudeforth,UK,Peanut Butter Cubes,2022-02-24,13685.0,184,2,74.375
+Van Tuxwell,India,Smooth Sliky Salty,2022-06-06,5376.0,38,6,141.47368421052633
+Oby Sorrel,UK,99% Dark & Pure,2022-01-25,13685.0,176,1,77.75568181818181
+Gunar Cockshoot,Australia,After Nines,2022-03-24,3080.0,73,3,42.19178082191781
+Jehu Rudeforth,New Zealand,50% Dark Bites,2022-04-20,3990.0,59,4,67.62711864406779
+Brien Boise,Australia,99% Dark & Pure,2022-07-04,2835.0,102,7,27.794117647058822
+Rafaelita Blaksland,UK,Smooth Sliky Salty,2022-01-13,4704.0,62,1,75.87096774193549
+Barr Faughny,USA,Orange Choco,2022-03-10,3703.0,11,3,336.6363636363636
+Mallorie Waber,Canada,Eclairs,2022-01-13,1442.0,286,1,5.041958041958042
+Karlen McCaffrey,New Zealand,Drinking Coco,2022-07-28,168.0,156,7,1.0769230769230769
+Marney O'Breen,New Zealand,Peanut Butter Cubes,2022-08-03,8379.0,173,8,48.433526011560694
+Beverie Moffet,Australia,Organic Choco Syrup,2022-01-26,6790.0,356,1,19.073033707865168
+Van Tuxwell,Canada,Organic Choco Syrup,2022-02-14,4067.0,42,2,96.83333333333333
+Roddy Speechley,USA,Smooth Sliky Salty,2022-04-05,3017.0,140,4,21.55
+Beverie Moffet,Canada,Milk Bars,2022-02-16,8799.0,250,2,35.196
+Curtice Advani,UK,85% Dark Bars,2022-06-08,1085.0,172,6,6.308139534883721
+Brien Boise,Australia,Eclairs,2022-06-27,6888.0,88,6,78.27272727272727
+Gunar Cockshoot,USA,Spicy Special Slims,2022-02-17,1267.0,157,2,8.070063694267516
+Marney O'Breen,USA,After Nines,2022-05-30,4753.0,163,5,29.15950920245399
+Husein Augar,UK,Drinking Coco,2022-03-14,3003.0,113,3,26.575221238938052
+Kaine Padly,Australia,Eclairs,2022-02-28,7672.0,115,2,66.71304347826087
+Karlen McCaffrey,India,Fruit & Nut Bars,2022-01-26,168.0,321,1,0.5233644859813084
+Roddy Speechley,Canada,Spicy Special Slims,2022-02-09,1652.0,186,2,8.881720430107526
+Husein Augar,USA,Eclairs,2022-07-07,4025.0,112,7,35.9375
+Dennison Crosswaite,New Zealand,White Choc,2022-07-05,9492.0,151,7,62.86092715231788
+Dennison Crosswaite,New Zealand,Manuka Honey Choco,2022-06-15,5061.0,301,6,16.813953488372093
+Van Tuxwell,New Zealand,85% Dark Bars,2022-05-24,1722.0,121,5,14.231404958677686
+Rafaelita Blaksland,UK,99% Dark & Pure,2022-06-29,12446.0,150,6,82.97333333333333
+Wilone O'Kielt,Australia,Manuka Honey Choco,2022-05-11,4284.0,94,5,45.57446808510638
+Karlen McCaffrey,UK,Almond Choco,2022-06-30,6839.0,133,6,51.421052631578945
+Andria Kimpton,Canada,After Nines,2022-05-11,2163.0,70,5,30.9
+Roddy Speechley,USA,Manuka Honey Choco,2022-07-22,9583.0,315,7,30.42222222222222
+Andria Kimpton,UK,50% Dark Bites,2022-08-24,2653.0,314,8,8.449044585987261
+Kelci Walkden,New Zealand,After Nines,2022-07-07,147.0,72,7,2.0416666666666665
+Camilla Castle,Australia,85% Dark Bars,2022-05-19,3654.0,14,5,261.0
+Karlen McCaffrey,India,Manuka Honey Choco,2022-07-04,2443.0,581,7,4.204819277108434
+Kelci Walkden,USA,After Nines,2022-06-02,938.0,16,6,58.625
+Karlen McCaffrey,USA,Raspberry Choco,2022-04-15,14749.0,354,4,41.663841807909606
+Mallorie Waber,Canada,Choco Coated Almonds,2022-07-11,4781.0,241,7,19.83817427385892
+Andria Kimpton,India,Spicy Special Slims,2022-02-23,6307.0,142,2,44.41549295774648
+Madelene Upcott,Canada,Almond Choco,2022-08-22,7602.0,102,8,74.52941176470588
+Kaine Padly,USA,Peanut Butter Cubes,2022-02-16,6790.0,188,2,36.11702127659574
+Van Tuxwell,USA,50% Dark Bites,2022-01-13,9737.0,160,1,60.85625
+Curtice Advani,Australia,Milk Bars,2022-02-14,6979.0,18,2,387.72222222222223
+Roddy Speechley,India,Eclairs,2022-06-10,4382.0,303,6,14.462046204620462
+Curtice Advani,India,Fruit & Nut Bars,2022-07-07,5243.0,176,7,29.789772727272727
+Curtice Advani,Canada,Almond Choco,2022-03-24,4865.0,70,3,69.5
+Brien Boise,Australia,Fruit & Nut Bars,2022-06-06,8575.0,23,6,372.82608695652175
+Dotty Strutley,Australia,Drinking Coco,2022-07-19,91.0,135,7,0.674074074074074
+Beverie Moffet,USA,Raspberry Choco,2022-04-19,14798.0,83,4,178.289156626506
+Marney O'Breen,India,85% Dark Bars,2022-07-19,2205.0,179,7,12.318435754189943
+Jehu Rudeforth,Canada,Drinking Coco,2022-07-15,441.0,24,7,18.375
+Ches Bonnell,New Zealand,Spicy Special Slims,2022-02-14,3556.0,18,2,197.55555555555554
+Brien Boise,Canada,99% Dark & Pure,2022-05-18,16793.0,416,5,40.36778846153846
+Barr Faughny,Australia,Fruit & Nut Bars,2022-06-30,15421.0,55,6,280.3818181818182
+Andria Kimpton,Australia,50% Dark Bites,2022-06-02,4438.0,227,6,19.550660792951543
+Andria Kimpton,Australia,Drinking Coco,2022-06-28,1603.0,48,6,33.395833333333336
+Marney O'Breen,Australia,Organic Choco Syrup,2022-05-16,273.0,174,5,1.5689655172413792
+Kelci Walkden,Canada,Baker's Choco Chips,2022-05-26,3073.0,302,5,10.175496688741722
+Karlen McCaffrey,India,Almond Choco,2022-07-06,6090.0,149,7,40.87248322147651
+Oby Sorrel,India,99% Dark & Pure,2022-05-27,10255.0,11,5,932.2727272727273
+Wilone O'Kielt,Australia,Caramel Stuffed Bars,2022-04-14,2030.0,11,4,184.54545454545453
+Van Tuxwell,Australia,Organic Choco Syrup,2022-08-10,19453.0,14,8,1389.5
+Camilla Castle,India,50% Dark Bites,2022-07-04,9275.0,411,7,22.5669099756691
+Oby Sorrel,India,Organic Choco Syrup,2022-07-08,6181.0,56,7,110.375
+Jan Morforth,USA,Peanut Butter Cubes,2022-07-22,9037.0,102,7,88.59803921568627
+Gigi Bohling,USA,Choco Coated Almonds,2022-03-02,12313.0,103,3,119.54368932038835
+Gigi Bohling,UK,Almond Choco,2022-01-10,5642.0,9,1,626.8888888888889
+Jehu Rudeforth,New Zealand,White Choc,2022-03-11,2800.0,241,3,11.618257261410788
+Andria Kimpton,New Zealand,Peanut Butter Cubes,2022-06-20,959.0,265,6,3.6188679245283017
+Van Tuxwell,UK,Organic Choco Syrup,2022-08-26,2002.0,214,8,9.355140186915888
+Roddy Speechley,Canada,Milk Bars,2022-07-13,609.0,32,7,19.03125
+Camilla Castle,USA,Spicy Special Slims,2022-02-11,1274.0,244,2,5.221311475409836
+Marney O'Breen,USA,Orange Choco,2022-01-27,7595.0,181,1,41.96132596685083
+Van Tuxwell,UK,99% Dark & Pure,2022-01-31,4725.0,137,1,34.48905109489051
+Camilla Castle,USA,White Choc,2022-08-18,9681.0,24,8,403.375
+Andria Kimpton,USA,Raspberry Choco,2022-06-30,14504.0,21,6,690.6666666666666
+Dotty Strutley,Australia,Fruit & Nut Bars,2022-08-23,280.0,311,8,0.9003215434083601
+Brien Boise,New Zealand,Mint Chip Choco,2022-08-01,63.0,181,8,0.34806629834254144
+Roddy Speechley,New Zealand,After Nines,2022-05-25,8001.0,10,5,800.1
+Roddy Speechley,Canada,Organic Choco Syrup,2022-01-10,4032.0,82,1,49.170731707317074
+Dennison Crosswaite,Australia,70% Dark Bites,2022-02-07,5859.0,108,2,54.25
+Karlen McCaffrey,USA,Orange Choco,2022-05-12,11095.0,401,5,27.668329177057355
+Madelene Upcott,Australia,Spicy Special Slims,2022-03-07,7182.0,408,3,17.602941176470587
+Dennison Crosswaite,Australia,85% Dark Bars,2022-04-05,6881.0,420,4,16.383333333333333
+Andria Kimpton,Canada,Caramel Stuffed Bars,2022-01-03,7154.0,348,1,20.557471264367816
+Dennison Crosswaite,UK,Eclairs,2022-03-24,6188.0,270,3,22.918518518518518
+Madelene Upcott,India,Raspberry Choco,2022-07-07,4221.0,9,7,469.0
+Van Tuxwell,USA,After Nines,2022-07-26,630.0,264,7,2.3863636363636362
+Wilone O'Kielt,Australia,Organic Choco Syrup,2022-07-07,1743.0,111,7,15.702702702702704
+Karlen McCaffrey,Canada,50% Dark Bites,2022-07-15,2919.0,65,7,44.90769230769231
+Roddy Speechley,New Zealand,Orange Choco,2022-04-01,49.0,97,4,0.5051546391752577
+Beverie Moffet,Australia,Eclairs,2022-06-20,1827.0,6,6,304.5
+Kelci Walkden,UK,Fruit & Nut Bars,2022-06-29,13006.0,482,6,26.983402489626556
+Marney O'Breen,USA,50% Dark Bites,2022-06-15,1064.0,106,6,10.037735849056604
+Husein Augar,USA,After Nines,2022-04-08,11571.0,180,4,64.28333333333333
+Dennison Crosswaite,Australia,Raspberry Choco,2022-03-14,5740.0,31,3,185.16129032258064
+Andria Kimpton,USA,Fruit & Nut Bars,2022-07-15,1456.0,359,7,4.055710306406685
+Kelci Walkden,India,Eclairs,2022-04-19,5334.0,80,4,66.675
+Marney O'Breen,USA,99% Dark & Pure,2022-03-28,4151.0,296,3,14.02364864864865
+Brien Boise,Canada,Spicy Special Slims,2022-03-04,8106.0,101,3,80.25742574257426
+Karlen McCaffrey,New Zealand,70% Dark Bites,2022-08-02,126.0,40,8,3.15
+Husein Augar,UK,Spicy Special Slims,2022-08-25,4697.0,42,8,111.83333333333333
+Marney O'Breen,USA,Almond Choco,2022-02-25,7798.0,167,2,46.69461077844311
+Kelci Walkden,India,Orange Choco,2022-06-07,9408.0,138,6,68.17391304347827
+Jan Morforth,India,Spicy Special Slims,2022-04-12,1939.0,520,4,3.728846153846154
+Ches Bonnell,India,Spicy Special Slims,2022-07-06,10906.0,94,7,116.02127659574468
+Kelci Walkden,UK,Smooth Sliky Salty,2022-01-19,5929.0,175,1,33.88
+Madelene Upcott,Australia,Fruit & Nut Bars,2022-01-05,5579.0,92,1,60.641304347826086
+Madelene Upcott,Canada,70% Dark Bites,2022-01-24,10927.0,141,1,77.49645390070921
+Wilone O'Kielt,Australia,Drinking Coco,2022-04-06,623.0,283,4,2.2014134275618376
+Gunar Cockshoot,Australia,Fruit & Nut Bars,2022-06-15,6013.0,21,6,286.3333333333333
+Gigi Bohling,Canada,Baker's Choco Chips,2022-01-28,1505.0,47,1,32.02127659574468
+Kelci Walkden,India,Caramel Stuffed Bars,2022-03-16,476.0,125,3,3.808
+Rafaelita Blaksland,Australia,Drinking Coco,2022-02-21,11550.0,396,2,29.166666666666668
+Kelci Walkden,USA,Manuka Honey Choco,2022-02-16,17318.0,87,2,199.05747126436782
+Jehu Rudeforth,Canada,Spicy Special Slims,2022-01-13,1848.0,27,1,68.44444444444444
+Kelci Walkden,Australia,Eclairs,2022-03-23,7273.0,547,3,13.296160877513712
+Curtice Advani,Canada,Spicy Special Slims,2022-06-16,854.0,118,6,7.237288135593221
+Oby Sorrel,India,Raspberry Choco,2022-04-14,6832.0,46,4,148.52173913043478
+Kelci Walkden,UK,Eclairs,2022-01-25,4606.0,57,1,80.80701754385964
+Jan Morforth,India,Almond Choco,2022-03-11,4466.0,22,3,203.0
+Dotty Strutley,UK,Almond Choco,2022-07-28,16114.0,96,7,167.85416666666666
+Marney O'Breen,New Zealand,After Nines,2022-03-09,1561.0,44,3,35.47727272727273
+Husein Augar,Australia,Orange Choco,2022-06-28,8897.0,188,6,47.32446808510638
+Marney O'Breen,Australia,Milk Bars,2022-07-28,2464.0,387,7,6.366925064599483
+Kelci Walkden,Canada,99% Dark & Pure,2022-08-15,4830.0,50,8,96.6
+Kaine Padly,Australia,Manuka Honey Choco,2022-01-12,2765.0,264,1,10.473484848484848
+Beverie Moffet,New Zealand,White Choc,2022-03-24,7126.0,7,3,1018.0
+Van Tuxwell,UK,Milk Bars,2022-07-25,4263.0,90,7,47.36666666666667
+Oby Sorrel,Canada,99% Dark & Pure,2022-08-01,3605.0,403,8,8.945409429280398
+Van Tuxwell,India,Organic Choco Syrup,2022-05-16,19929.0,174,5,114.53448275862068
+Roddy Speechley,India,Smooth Sliky Salty,2022-08-10,5103.0,140,8,36.45
+Jan Morforth,India,Eclairs,2022-01-05,2541.0,27,1,94.11111111111111
+Ches Bonnell,UK,Smooth Sliky Salty,2022-07-11,5663.0,110,7,51.481818181818184
+Wilone O'Kielt,USA,After Nines,2022-04-25,392.0,30,4,13.066666666666666
+Gigi Bohling,New Zealand,Fruit & Nut Bars,2022-04-04,10976.0,121,4,90.7107438016529
+Barr Faughny,USA,Raspberry Choco,2022-04-12,9282.0,101,4,91.9009900990099
+Wilone O'Kielt,New Zealand,85% Dark Bars,2022-08-02,1827.0,117,8,15.615384615384615
+Gigi Bohling,New Zealand,Manuka Honey Choco,2022-06-28,8267.0,272,6,30.393382352941178
+Ches Bonnell,Australia,Eclairs,2022-07-05,4116.0,128,7,32.15625
+Rafaelita Blaksland,New Zealand,Choco Coated Almonds,2022-06-07,2093.0,45,6,46.51111111111111
+Brien Boise,New Zealand,Smooth Sliky Salty,2022-01-18,1015.0,27,1,37.592592592592595
+Brien Boise,Australia,Baker's Choco Chips,2022-01-04,12516.0,212,1,59.0377358490566
+Dennison Crosswaite,Australia,99% Dark & Pure,2022-01-31,2758.0,18,1,153.22222222222223
+Kelci Walkden,India,Almond Choco,2022-03-14,3297.0,149,3,22.12751677852349
+Camilla Castle,Australia,70% Dark Bites,2022-04-29,6048.0,477,4,12.679245283018869
+Oby Sorrel,India,Smooth Sliky Salty,2022-02-07,10101.0,108,2,93.52777777777777
+Kaine Padly,UK,Organic Choco Syrup,2022-03-31,2282.0,178,3,12.820224719101123
+Marney O'Breen,India,Caramel Stuffed Bars,2022-03-16,4361.0,81,3,53.839506172839506
+Karlen McCaffrey,UK,Eclairs,2022-01-25,7798.0,196,1,39.785714285714285
+Van Tuxwell,India,Baker's Choco Chips,2022-06-20,3052.0,447,6,6.827740492170022
+Gigi Bohling,UK,After Nines,2022-03-29,8029.0,175,3,45.88
+Curtice Advani,Australia,Orange Choco,2022-07-12,854.0,136,7,6.279411764705882
+Jehu Rudeforth,Canada,Smooth Sliky Salty,2022-07-11,5460.0,138,7,39.56521739130435
+Karlen McCaffrey,Canada,Smooth Sliky Salty,2022-01-19,3017.0,184,1,16.39673913043478
+Andria Kimpton,USA,85% Dark Bars,2022-04-05,8911.0,82,4,108.67073170731707
+Jehu Rudeforth,Canada,Milk Bars,2022-02-21,7203.0,12,2,600.25
+Rafaelita Blaksland,New Zealand,Caramel Stuffed Bars,2022-05-20,13083.0,14,5,934.5
+Mallorie Waber,Australia,Milk Bars,2022-07-29,2779.0,104,7,26.721153846153847
+Barr Faughny,USA,Fruit & Nut Bars,2022-01-28,9058.0,46,1,196.91304347826087
+Marney O'Breen,UK,Caramel Stuffed Bars,2022-07-19,3549.0,112,7,31.6875
+Mallorie Waber,New Zealand,Manuka Honey Choco,2022-04-13,9436.0,11,4,857.8181818181819
+Roddy Speechley,India,Peanut Butter Cubes,2022-02-11,10283.0,21,2,489.6666666666667
+Roddy Speechley,New Zealand,Milk Bars,2022-03-02,5446.0,116,3,46.94827586206897
+Ches Bonnell,Australia,White Choc,2022-03-02,1043.0,202,3,5.163366336633663
+Van Tuxwell,USA,99% Dark & Pure,2022-07-28,12586.0,6,7,2097.6666666666665
+Kelci Walkden,India,After Nines,2022-01-07,1687.0,520,1,3.2442307692307693
+Brien Boise,UK,White Choc,2022-04-12,5299.0,167,4,31.730538922155688
+Van Tuxwell,Canada,Almond Choco,2022-06-27,3213.0,72,6,44.625
+Jehu Rudeforth,Australia,50% Dark Bites,2022-01-14,5194.0,418,1,12.425837320574162
+Karlen McCaffrey,UK,Baker's Choco Chips,2022-02-07,4753.0,389,2,12.218508997429305
+Jehu Rudeforth,Australia,Orange Choco,2022-03-23,13706.0,26,3,527.1538461538462
+Marney O'Breen,India,Peanut Butter Cubes,2022-01-10,6489.0,146,1,44.445205479452056
+Oby Sorrel,UK,Choco Coated Almonds,2022-03-17,9324.0,41,3,227.41463414634146
+Gigi Bohling,USA,Spicy Special Slims,2022-01-21,10829.0,54,1,200.53703703703704
+Barr Faughny,Australia,White Choc,2022-07-04,8113.0,370,7,21.927027027027027
+Kaine Padly,Canada,Peanut Butter Cubes,2022-07-04,3269.0,176,7,18.573863636363637
+Dotty Strutley,USA,Manuka Honey Choco,2022-08-10,273.0,210,8,1.3
+Dennison Crosswaite,Australia,50% Dark Bites,2022-04-01,7287.0,12,4,607.25
+Gigi Bohling,India,Raspberry Choco,2022-02-22,2583.0,159,2,16.245283018867923
+Camilla Castle,UK,White Choc,2022-01-03,9982.0,187,1,53.37967914438503
+Karlen McCaffrey,India,Drinking Coco,2022-05-31,4795.0,233,5,20.5793991416309
+Dotty Strutley,UK,99% Dark & Pure,2022-01-03,9310.0,282,1,33.01418439716312
+Husein Augar,New Zealand,Caramel Stuffed Bars,2022-01-27,497.0,475,1,1.0463157894736843
+Barr Faughny,UK,50% Dark Bites,2022-01-28,581.0,65,1,8.938461538461539
+Curtice Advani,Australia,Organic Choco Syrup,2022-06-28,3472.0,311,6,11.163987138263666
+Husein Augar,UK,Choco Coated Almonds,2022-03-02,4333.0,43,3,100.76744186046511
+Wilone O'Kielt,Australia,After Nines,2022-05-27,3325.0,26,5,127.88461538461539
+Dennison Crosswaite,USA,Almond Choco,2022-06-30,11718.0,84,6,139.5
+Barr Faughny,Canada,Peanut Butter Cubes,2022-06-07,2100.0,78,6,26.923076923076923
+Kaine Padly,USA,70% Dark Bites,2022-05-12,4018.0,100,5,40.18
+Barr Faughny,New Zealand,Raspberry Choco,2022-07-29,6468.0,66,7,98.0
+Dennison Crosswaite,UK,White Choc,2022-08-03,7238.0,265,8,27.31320754716981
+Barr Faughny,India,Baker's Choco Chips,2022-08-18,6454.0,141,8,45.773049645390074
+Van Tuxwell,New Zealand,Smooth Sliky Salty,2022-06-14,3115.0,42,6,74.16666666666667
+Beverie Moffet,UK,White Choc,2022-06-30,6475.0,76,6,85.19736842105263
+Camilla Castle,New Zealand,Mint Chip Choco,2022-06-13,1162.0,190,6,6.11578947368421
+Ches Bonnell,UK,Orange Choco,2022-04-27,14238.0,54,4,263.6666666666667
+Jan Morforth,Australia,White Choc,2022-07-27,3472.0,32,7,108.5
+Mallorie Waber,Canada,85% Dark Bars,2022-04-20,1428.0,424,4,3.3679245283018866
+Rafaelita Blaksland,India,Spicy Special Slims,2022-01-04,8064.0,134,1,60.17910447761194
+Ches Bonnell,Australia,Mint Chip Choco,2022-02-21,9660.0,92,2,105.0
+Karlen McCaffrey,Australia,White Choc,2022-01-05,7357.0,48,1,153.27083333333334
+Beverie Moffet,India,Drinking Coco,2022-07-15,6055.0,46,7,131.6304347826087
+Brien Boise,Australia,Choco Coated Almonds,2022-05-25,5124.0,62,5,82.64516129032258
+Karlen McCaffrey,Canada,Eclairs,2022-04-20,3479.0,358,4,9.717877094972067
+Gigi Bohling,USA,99% Dark & Pure,2022-06-02,784.0,249,6,3.1485943775100402
+Marney O'Breen,UK,Smooth Sliky Salty,2022-05-13,18991.0,88,5,215.8068181818182
+Beverie Moffet,New Zealand,Baker's Choco Chips,2022-08-03,1372.0,144,8,9.527777777777779
+Beverie Moffet,Australia,Milk Bars,2022-05-25,735.0,390,5,1.8846153846153846
+Van Tuxwell,UK,Raspberry Choco,2022-03-16,6538.0,79,3,82.75949367088607
+Jan Morforth,Australia,Orange Choco,2022-07-04,3199.0,122,7,26.221311475409838
+Jehu Rudeforth,India,50% Dark Bites,2022-07-05,3472.0,135,7,25.71851851851852
+Madelene Upcott,USA,After Nines,2022-03-15,4571.0,430,3,10.630232558139534
+Barr Faughny,UK,Raspberry Choco,2022-08-22,5481.0,69,8,79.43478260869566
+Ches Bonnell,Australia,70% Dark Bites,2022-01-12,3136.0,125,1,25.088
+Marney O'Breen,UK,Baker's Choco Chips,2022-06-10,252.0,154,6,1.6363636363636365
+Kaine Padly,Australia,Peanut Butter Cubes,2022-03-25,5460.0,286,3,19.09090909090909
+Rafaelita Blaksland,India,Almond Choco,2022-07-27,3395.0,99,7,34.292929292929294
+Husein Augar,UK,Caramel Stuffed Bars,2022-04-15,14938.0,433,4,34.49884526558891
+Roddy Speechley,India,Orange Choco,2022-06-27,4053.0,19,6,213.31578947368422
+Jehu Rudeforth,UK,70% Dark Bites,2022-04-14,5565.0,258,4,21.569767441860463
+Husein Augar,Australia,Manuka Honey Choco,2022-03-15,7161.0,92,3,77.83695652173913
+Madelene Upcott,USA,Eclairs,2022-03-18,8883.0,200,3,44.415
+Brien Boise,India,Eclairs,2022-04-29,1351.0,61,4,22.147540983606557
+Mallorie Waber,New Zealand,White Choc,2022-02-25,3171.0,246,2,12.890243902439025
+Husein Augar,USA,Milk Bars,2022-03-02,854.0,56,3,15.25
+Van Tuxwell,Australia,Milk Bars,2022-06-20,7910.0,87,6,90.91954022988506
+Beverie Moffet,Canada,White Choc,2022-07-15,9275.0,173,7,53.61271676300578
+Dotty Strutley,Australia,50% Dark Bites,2022-05-12,3108.0,252,5,12.333333333333334
+Mallorie Waber,New Zealand,Organic Choco Syrup,2022-07-01,5075.0,256,7,19.82421875
+Husein Augar,USA,85% Dark Bars,2022-08-08,378.0,54,8,7.0
+Madelene Upcott,Australia,50% Dark Bites,2022-07-25,7350.0,6,7,1225.0
+Wilone O'Kielt,UK,Drinking Coco,2022-05-18,3388.0,55,5,61.6
+Camilla Castle,India,Peanut Butter Cubes,2022-07-15,11837.0,277,7,42.73285198555957
+Curtice Advani,India,70% Dark Bites,2022-07-05,2282.0,44,7,51.86363636363637
+Mallorie Waber,USA,Manuka Honey Choco,2022-07-04,5425.0,96,7,56.510416666666664
+Dotty Strutley,UK,70% Dark Bites,2022-06-20,1267.0,216,6,5.8657407407407405
+Gunar Cockshoot,Australia,Almond Choco,2022-01-25,3752.0,424,1,8.849056603773585
+Kaine Padly,New Zealand,Spicy Special Slims,2022-07-01,7728.0,37,7,208.86486486486487
+Gigi Bohling,USA,50% Dark Bites,2022-04-13,2296.0,59,4,38.91525423728814
+Beverie Moffet,UK,Smooth Sliky Salty,2022-05-04,4403.0,76,5,57.93421052631579
+Beverie Moffet,Australia,Baker's Choco Chips,2022-08-04,3192.0,109,8,29.28440366972477
+Beverie Moffet,India,70% Dark Bites,2022-06-01,448.0,146,6,3.0684931506849313
+Jehu Rudeforth,UK,Choco Coated Almonds,2022-04-22,4270.0,185,4,23.08108108108108
+Kaine Padly,USA,50% Dark Bites,2022-08-03,70.0,27,8,2.5925925925925926
+Ches Bonnell,USA,Orange Choco,2022-06-10,1743.0,69,6,25.26086956521739
+Gunar Cockshoot,UK,Manuka Honey Choco,2022-06-27,6762.0,46,6,147.0
+Marney O'Breen,Australia,Smooth Sliky Salty,2022-01-03,3745.0,170,1,22.029411764705884
+Marney O'Breen,India,After Nines,2022-07-11,2639.0,179,7,14.743016759776536
+Ches Bonnell,New Zealand,Milk Bars,2022-08-17,4389.0,126,8,34.833333333333336
+Rafaelita Blaksland,USA,Fruit & Nut Bars,2022-01-18,2604.0,65,1,40.06153846153846
+Ches Bonnell,India,Organic Choco Syrup,2022-03-08,16569.0,99,3,167.36363636363637
+Mallorie Waber,Australia,Orange Choco,2022-03-07,14658.0,275,3,53.301818181818184
+Husein Augar,India,70% Dark Bites,2022-05-09,6454.0,157,5,41.10828025477707
+Barr Faughny,New Zealand,85% Dark Bars,2022-05-23,2100.0,157,5,13.375796178343949
+Madelene Upcott,UK,Caramel Stuffed Bars,2022-04-15,161.0,145,4,1.110344827586207
+Gigi Bohling,Australia,Drinking Coco,2022-07-27,2807.0,139,7,20.194244604316548
+Marney O'Breen,Canada,Choco Coated Almonds,2022-08-22,2639.0,406,8,6.5
+Ches Bonnell,USA,70% Dark Bites,2022-05-11,4571.0,122,5,37.467213114754095
+Madelene Upcott,India,Organic Choco Syrup,2022-01-26,4781.0,38,1,125.8157894736842
+Barr Faughny,USA,50% Dark Bites,2022-04-14,13034.0,117,4,111.4017094017094
+Dennison Crosswaite,New Zealand,Mint Chip Choco,2022-04-05,6454.0,417,4,15.477218225419664
+Marney O'Breen,New Zealand,Smooth Sliky Salty,2022-06-14,8484.0,57,6,148.8421052631579
+Brien Boise,Canada,Almond Choco,2022-04-13,4781.0,125,4,38.248
+Beverie Moffet,Australia,White Choc,2022-06-27,2240.0,166,6,13.493975903614459
+Dotty Strutley,Australia,Eclairs,2022-01-26,6979.0,3,1,2326.3333333333335
+Barr Faughny,UK,White Choc,2022-07-05,1652.0,72,7,22.944444444444443
+Beverie Moffet,Canada,Baker's Choco Chips,2022-01-11,13447.0,95,1,141.54736842105262
+Kelci Walkden,USA,White Choc,2022-03-07,9422.0,22,3,428.27272727272725
+Kaine Padly,Canada,50% Dark Bites,2022-03-04,8687.0,100,3,86.87
+Karlen McCaffrey,Canada,Organic Choco Syrup,2022-07-15,2415.0,312,7,7.740384615384615
+Kaine Padly,UK,Peanut Butter Cubes,2022-05-11,6272.0,86,5,72.93023255813954
+Karlen McCaffrey,USA,Milk Bars,2022-01-27,4389.0,7,1,627.0
+Karlen McCaffrey,India,Orange Choco,2022-06-27,3122.0,149,6,20.953020134228186
+Ches Bonnell,India,Smooth Sliky Salty,2022-08-03,8043.0,18,8,446.8333333333333
+Wilone O'Kielt,New Zealand,Mint Chip Choco,2022-08-19,11662.0,242,8,48.1900826446281
+Wilone O'Kielt,Australia,Fruit & Nut Bars,2022-06-15,392.0,102,6,3.843137254901961
+Dennison Crosswaite,UK,Peanut Butter Cubes,2022-02-07,8925.0,158,2,56.4873417721519
+Karlen McCaffrey,Australia,Almond Choco,2022-07-08,7294.0,128,7,56.984375
+Dennison Crosswaite,India,Milk Bars,2022-04-21,1526.0,96,4,15.895833333333334
+Ches Bonnell,UK,Mint Chip Choco,2022-04-08,2688.0,209,4,12.861244019138756
+Husein Augar,Australia,50% Dark Bites,2022-08-19,14889.0,52,8,286.3269230769231
+Jan Morforth,India,Fruit & Nut Bars,2022-05-04,2912.0,55,5,52.945454545454545
+Mallorie Waber,USA,85% Dark Bars,2022-05-11,2632.0,108,5,24.37037037037037
+Mallorie Waber,USA,Eclairs,2022-03-22,6328.0,51,3,124.07843137254902
+Dennison Crosswaite,Canada,Spicy Special Slims,2022-08-10,2527.0,216,8,11.699074074074074
+Dennison Crosswaite,USA,Fruit & Nut Bars,2022-05-04,1414.0,318,5,4.446540880503145
+Kelci Walkden,USA,99% Dark & Pure,2022-08-18,7714.0,238,8,32.411764705882355
+Dotty Strutley,Canada,Raspberry Choco,2022-08-03,4347.0,238,8,18.264705882352942
+Marney O'Breen,New Zealand,Milk Bars,2022-01-14,7490.0,315,1,23.77777777777778
+Madelene Upcott,Australia,Choco Coated Almonds,2022-04-08,2058.0,72,4,28.583333333333332
+Kelci Walkden,UK,Orange Choco,2022-08-01,3640.0,3,8,1213.3333333333333
+Dennison Crosswaite,Canada,Eclairs,2022-03-15,455.0,45,3,10.11111111111111
+Karlen McCaffrey,India,Mint Chip Choco,2022-07-15,10990.0,184,7,59.72826086956522
+Barr Faughny,New Zealand,Almond Choco,2022-01-13,5558.0,127,1,43.76377952755905
+Mallorie Waber,Australia,85% Dark Bars,2022-08-26,2541.0,53,8,47.943396226415096
+Ches Bonnell,Canada,Eclairs,2022-01-10,1876.0,172,1,10.906976744186046
+Gigi Bohling,Australia,White Choc,2022-05-11,5523.0,87,5,63.48275862068966
+Beverie Moffet,New Zealand,85% Dark Bars,2022-08-30,11200.0,22,8,509.09090909090907
+Kaine Padly,USA,Caramel Stuffed Bars,2022-07-21,5593.0,122,7,45.84426229508197
+Mallorie Waber,Australia,Almond Choco,2022-08-01,7882.0,125,8,63.056
+Brien Boise,Canada,85% Dark Bars,2022-02-17,10241.0,259,2,39.54054054054054
+Brien Boise,Australia,Drinking Coco,2022-07-27,6832.0,156,7,43.794871794871796
+Dotty Strutley,USA,Orange Choco,2022-02-23,1379.0,107,2,12.88785046728972
+Rafaelita Blaksland,Australia,50% Dark Bites,2022-03-22,3010.0,40,3,75.25
+Dennison Crosswaite,India,99% Dark & Pure,2022-06-23,6888.0,311,6,22.14790996784566
+Curtice Advani,UK,White Choc,2022-02-01,1540.0,73,2,21.095890410958905
+Kelci Walkden,Australia,After Nines,2022-03-02,6916.0,288,3,24.01388888888889
+Gigi Bohling,UK,Fruit & Nut Bars,2022-04-06,1232.0,86,4,14.325581395348838
+Gunar Cockshoot,Australia,Raspberry Choco,2022-03-17,602.0,72,3,8.36111111111111
+Curtice Advani,UK,Fruit & Nut Bars,2022-06-24,10927.0,136,6,80.34558823529412
+Barr Faughny,Canada,50% Dark Bites,2022-07-19,10185.0,303,7,33.613861386138616
+Curtice Advani,USA,Spicy Special Slims,2022-07-11,1603.0,264,7,6.071969696969697
+Brien Boise,India,Almond Choco,2022-01-13,2170.0,218,1,9.954128440366972
+Oby Sorrel,New Zealand,Smooth Sliky Salty,2022-07-07,8673.0,60,7,144.55
+Jan Morforth,India,85% Dark Bars,2022-05-25,4760.0,418,5,11.38755980861244
+Marney O'Breen,India,Fruit & Nut Bars,2022-04-13,4753.0,151,4,31.47682119205298
+Andria Kimpton,New Zealand,50% Dark Bites,2022-03-02,3374.0,202,3,16.702970297029704
+Gunar Cockshoot,Canada,Raspberry Choco,2022-06-23,2058.0,126,6,16.333333333333332
+Kelci Walkden,USA,Drinking Coco,2022-07-26,6454.0,160,7,40.3375
+Van Tuxwell,Canada,White Choc,2022-03-22,420.0,3,3,140.0
+Rafaelita Blaksland,USA,Baker's Choco Chips,2022-06-09,2863.0,58,6,49.36206896551724
+Van Tuxwell,Australia,Caramel Stuffed Bars,2022-05-17,5936.0,59,5,100.61016949152543
+Ches Bonnell,New Zealand,Peanut Butter Cubes,2022-03-04,889.0,273,3,3.2564102564102564
+Kelci Walkden,Canada,Milk Bars,2022-07-07,16016.0,28,7,572.0
+Dennison Crosswaite,Canada,Choco Coated Almonds,2022-01-13,10479.0,118,1,88.80508474576271
+Curtice Advani,Australia,Almond Choco,2022-07-13,2912.0,75,7,38.82666666666667
+Madelene Upcott,Australia,85% Dark Bars,2022-06-16,1575.0,329,6,4.787234042553192
+Gigi Bohling,UK,50% Dark Bites,2022-07-18,8197.0,69,7,118.79710144927536
+Ches Bonnell,UK,Manuka Honey Choco,2022-05-30,4221.0,395,5,10.686075949367089
+Gigi Bohling,UK,70% Dark Bites,2022-06-21,840.0,81,6,10.37037037037037
+Jehu Rudeforth,Australia,Peanut Butter Cubes,2022-06-24,5691.0,38,6,149.76315789473685
+Marney O'Breen,India,Eclairs,2022-01-13,3472.0,96,1,36.166666666666664
+Curtice Advani,Canada,Fruit & Nut Bars,2022-04-04,4193.0,195,4,21.502564102564104
+Kaine Padly,UK,Smooth Sliky Salty,2022-06-08,9016.0,554,6,16.27436823104693
+Karlen McCaffrey,Canada,Spicy Special Slims,2022-08-02,6328.0,47,8,134.63829787234042
+Kelci Walkden,USA,Organic Choco Syrup,2022-07-21,9870.0,152,7,64.9342105263158
+Curtice Advani,India,Spicy Special Slims,2022-06-20,161.0,134,6,1.2014925373134329
+Roddy Speechley,India,After Nines,2022-06-22,2576.0,112,6,23.0
+Camilla Castle,Australia,Caramel Stuffed Bars,2022-05-02,3178.0,16,5,198.625
+Curtice Advani,Australia,99% Dark & Pure,2022-01-07,4676.0,84,1,55.666666666666664
+Mallorie Waber,UK,50% Dark Bites,2022-02-21,5502.0,99,2,55.57575757575758
+Ches Bonnell,Canada,Baker's Choco Chips,2022-03-21,7462.0,371,3,20.11320754716981
+Van Tuxwell,UK,Drinking Coco,2022-04-04,5803.0,136,4,42.669117647058826
+Gunar Cockshoot,Canada,Fruit & Nut Bars,2022-03-24,13888.0,203,3,68.41379310344827
+Gunar Cockshoot,New Zealand,Spicy Special Slims,2022-06-28,6867.0,183,6,37.52459016393443
+Gunar Cockshoot,Australia,Drinking Coco,2022-01-14,2317.0,195,1,11.882051282051282
+Karlen McCaffrey,New Zealand,Fruit & Nut Bars,2022-02-07,1218.0,135,2,9.022222222222222
+Dennison Crosswaite,New Zealand,Drinking Coco,2022-01-11,4109.0,197,1,20.85786802030457
+Jehu Rudeforth,India,99% Dark & Pure,2022-02-25,1953.0,242,2,8.070247933884298
+Dotty Strutley,Australia,Mint Chip Choco,2022-08-01,6790.0,25,8,271.6
+Roddy Speechley,Australia,Mint Chip Choco,2022-05-05,6797.0,252,5,26.97222222222222
+Madelene Upcott,New Zealand,Raspberry Choco,2022-05-18,9226.0,415,5,22.23132530120482
+Dotty Strutley,New Zealand,Choco Coated Almonds,2022-01-04,5733.0,348,1,16.474137931034484
+Roddy Speechley,New Zealand,50% Dark Bites,2022-05-09,4312.0,211,5,20.436018957345972
+Rafaelita Blaksland,India,Smooth Sliky Salty,2022-05-06,1638.0,81,5,20.22222222222222
+Husein Augar,UK,White Choc,2022-01-13,10815.0,145,1,74.58620689655173
+Roddy Speechley,Australia,Almond Choco,2022-06-24,4466.0,74,6,60.351351351351354
+Van Tuxwell,USA,Caramel Stuffed Bars,2022-02-14,987.0,21,2,47.0
+Camilla Castle,Australia,99% Dark & Pure,2022-01-18,4669.0,101,1,46.227722772277225
+Kaine Padly,India,Milk Bars,2022-05-02,2905.0,91,5,31.923076923076923
+Ches Bonnell,Australia,Smooth Sliky Salty,2022-05-16,7490.0,54,5,138.7037037037037
+Mallorie Waber,USA,Almond Choco,2022-01-28,6986.0,368,1,18.983695652173914
+Kaine Padly,Canada,99% Dark & Pure,2022-06-24,1288.0,409,6,3.1491442542787285
+Oby Sorrel,UK,After Nines,2022-07-18,2345.0,104,7,22.548076923076923
+Gunar Cockshoot,UK,Eclairs,2022-04-13,3619.0,164,4,22.067073170731707
+Dotty Strutley,USA,Caramel Stuffed Bars,2022-04-15,16982.0,76,4,223.44736842105263
+Jan Morforth,India,Peanut Butter Cubes,2022-01-04,8092.0,178,1,45.46067415730337
+Husein Augar,Australia,Eclairs,2022-07-04,6993.0,31,7,225.58064516129033
+Beverie Moffet,USA,Smooth Sliky Salty,2022-03-24,2317.0,352,3,6.582386363636363
+Camilla Castle,Australia,Manuka Honey Choco,2022-03-17,637.0,169,3,3.769230769230769
+Oby Sorrel,Australia,Almond Choco,2022-02-15,6034.0,223,2,27.05829596412556
+Jan Morforth,USA,Orange Choco,2022-06-29,980.0,146,6,6.712328767123288
+Gigi Bohling,USA,Fruit & Nut Bars,2022-05-24,2821.0,112,5,25.1875
+Mallorie Waber,UK,Milk Bars,2022-01-10,3563.0,284,1,12.545774647887324
+Curtice Advani,USA,Raspberry Choco,2022-03-15,2996.0,139,3,21.553956834532375
+Marney O'Breen,Canada,Milk Bars,2022-02-08,2436.0,309,2,7.883495145631068
+Brien Boise,India,Caramel Stuffed Bars,2022-02-25,1540.0,100,2,15.4
+Gunar Cockshoot,USA,Eclairs,2022-05-03,6916.0,42,5,164.66666666666666
+Roddy Speechley,USA,Fruit & Nut Bars,2022-06-14,5509.0,24,6,229.54166666666666
+Gunar Cockshoot,India,50% Dark Bites,2022-08-09,12992.0,83,8,156.53012048192772
+Wilone O'Kielt,New Zealand,Manuka Honey Choco,2022-07-11,3724.0,234,7,15.914529914529915
+Kaine Padly,UK,Manuka Honey Choco,2022-01-14,7133.0,118,1,60.44915254237288
+Van Tuxwell,Canada,Manuka Honey Choco,2022-02-24,8617.0,46,2,187.32608695652175
+Wilone O'Kielt,New Zealand,Almond Choco,2022-03-15,9198.0,144,3,63.875
+Oby Sorrel,New Zealand,Baker's Choco Chips,2022-04-25,11823.0,47,4,251.5531914893617
+Dennison Crosswaite,Australia,Organic Choco Syrup,2022-05-10,5775.0,41,5,140.85365853658536
+Marney O'Breen,Australia,Spicy Special Slims,2022-06-23,13125.0,275,6,47.72727272727273
+Beverie Moffet,Canada,Smooth Sliky Salty,2022-02-28,14287.0,370,2,38.61351351351351
+Brien Boise,USA,Organic Choco Syrup,2022-05-25,16233.0,138,5,117.6304347826087
+Roddy Speechley,New Zealand,Baker's Choco Chips,2022-02-22,5313.0,215,2,24.711627906976744
+Van Tuxwell,UK,85% Dark Bars,2022-07-11,3577.0,134,7,26.69402985074627
+Marney O'Breen,Canada,Spicy Special Slims,2022-01-03,3528.0,336,1,10.5
+Rafaelita Blaksland,New Zealand,70% Dark Bites,2022-08-24,679.0,280,8,2.425
+Beverie Moffet,USA,50% Dark Bites,2022-07-28,2450.0,352,7,6.9602272727272725
+Brien Boise,USA,Mint Chip Choco,2022-05-25,10577.0,150,5,70.51333333333334
+Karlen McCaffrey,New Zealand,Eclairs,2022-05-06,2597.0,177,5,14.67231638418079
+Barr Faughny,India,Drinking Coco,2022-01-28,2219.0,142,1,15.626760563380282
+Marney O'Breen,UK,Orange Choco,2022-06-06,11319.0,12,6,943.25
+Brien Boise,New Zealand,Baker's Choco Chips,2022-07-12,5978.0,24,7,249.08333333333334
+Ches Bonnell,Canada,Spicy Special Slims,2022-08-05,5327.0,183,8,29.10928961748634
+Brien Boise,USA,Orange Choco,2022-01-28,6020.0,147,1,40.95238095238095
+Kaine Padly,India,Spicy Special Slims,2022-08-31,5614.0,137,8,40.97810218978102
+Mallorie Waber,USA,50% Dark Bites,2022-04-19,1736.0,13,4,133.53846153846155
+Mallorie Waber,UK,Mint Chip Choco,2022-06-29,6384.0,2,6,3192.0
+Beverie Moffet,India,Choco Coated Almonds,2022-02-24,3577.0,261,2,13.704980842911878
+Madelene Upcott,UK,Smooth Sliky Salty,2022-03-04,14539.0,84,3,173.08333333333334
+Gigi Bohling,India,Eclairs,2022-06-21,3493.0,68,6,51.36764705882353
+Rafaelita Blaksland,Australia,Organic Choco Syrup,2022-01-26,994.0,105,1,9.466666666666667
+Oby Sorrel,New Zealand,White Choc,2022-06-10,4361.0,40,6,109.025
+Andria Kimpton,UK,Drinking Coco,2022-05-23,1554.0,65,5,23.907692307692308
+Kelci Walkden,India,Milk Bars,2022-04-15,966.0,107,4,9.02803738317757
+Karlen McCaffrey,New Zealand,Caramel Stuffed Bars,2022-01-31,5334.0,227,1,23.497797356828194
+Andria Kimpton,New Zealand,Organic Choco Syrup,2022-03-04,4935.0,39,3,126.53846153846153
+Barr Faughny,New Zealand,After Nines,2022-04-19,10024.0,84,4,119.33333333333333
+Beverie Moffet,UK,Almond Choco,2022-05-16,2506.0,100,5,25.06
+Oby Sorrel,Australia,Raspberry Choco,2022-02-17,1043.0,120,2,8.691666666666666
+Dennison Crosswaite,USA,Raspberry Choco,2022-01-18,6524.0,257,1,25.3852140077821
+Roddy Speechley,Canada,Orange Choco,2022-02-09,8148.0,85,2,95.85882352941177
+Mallorie Waber,Canada,Orange Choco,2022-03-23,3577.0,178,3,20.09550561797753
+Madelene Upcott,New Zealand,Caramel Stuffed Bars,2022-02-01,3374.0,151,2,22.344370860927153
+Mallorie Waber,India,Drinking Coco,2022-03-07,3948.0,142,3,27.802816901408452
+Ches Bonnell,UK,White Choc,2022-01-03,3269.0,226,1,14.464601769911505
+Ches Bonnell,USA,White Choc,2022-02-11,5271.0,341,2,15.457478005865102
+Dennison Crosswaite,New Zealand,Orange Choco,2022-03-16,4571.0,140,3,32.65
+Dotty Strutley,India,White Choc,2022-08-15,12327.0,330,8,37.35454545454545
+Gigi Bohling,India,Manuka Honey Choco,2022-05-12,4935.0,73,5,67.6027397260274
+Van Tuxwell,India,Spicy Special Slims,2022-04-11,6167.0,4,4,1541.75
+Jan Morforth,New Zealand,Mint Chip Choco,2022-06-30,18340.0,285,6,64.35087719298245
+Dotty Strutley,New Zealand,White Choc,2022-06-15,7014.0,60,6,116.9
+Rafaelita Blaksland,Canada,Caramel Stuffed Bars,2022-08-01,7119.0,101,8,70.48514851485149
+Kaine Padly,USA,Milk Bars,2022-06-15,15491.0,58,6,267.08620689655174
+Brien Boise,India,After Nines,2022-06-16,5747.0,45,6,127.71111111111111
+Oby Sorrel,New Zealand,Raspberry Choco,2022-05-13,4550.0,281,5,16.19217081850534
+Dennison Crosswaite,USA,Drinking Coco,2022-05-10,2191.0,138,5,15.876811594202898
+Oby Sorrel,India,Eclairs,2022-08-25,5663.0,322,8,17.58695652173913
+Ches Bonnell,New Zealand,Organic Choco Syrup,2022-07-15,7623.0,85,7,89.68235294117648
+Gigi Bohling,UK,Baker's Choco Chips,2022-05-16,9023.0,409,5,22.061124694376527
+Jan Morforth,Australia,50% Dark Bites,2022-06-14,3402.0,182,6,18.692307692307693
+Beverie Moffet,Australia,Smooth Sliky Salty,2022-01-25,10507.0,467,1,22.498929336188436
+Ches Bonnell,USA,Organic Choco Syrup,2022-07-28,7721.0,14,7,551.5
+Brien Boise,Canada,Mint Chip Choco,2022-01-28,5033.0,178,1,28.275280898876403
+Kaine Padly,UK,Orange Choco,2022-06-29,1960.0,191,6,10.261780104712042
+Karlen McCaffrey,Australia,70% Dark Bites,2022-06-24,238.0,317,6,0.750788643533123
+Gunar Cockshoot,Canada,Mint Chip Choco,2022-07-01,7756.0,410,7,18.917073170731708
+Roddy Speechley,USA,Peanut Butter Cubes,2022-02-25,1736.0,137,2,12.671532846715328
+Curtice Advani,Canada,Smooth Sliky Salty,2022-08-01,2660.0,12,8,221.66666666666666
+Oby Sorrel,Australia,Milk Bars,2022-06-21,7672.0,254,6,30.20472440944882
+Camilla Castle,New Zealand,Spicy Special Slims,2022-01-25,11564.0,24,1,481.8333333333333
+Gigi Bohling,UK,Milk Bars,2022-05-17,1365.0,232,5,5.883620689655173
+Andria Kimpton,Australia,85% Dark Bars,2022-08-23,4186.0,233,8,17.965665236051503
+Camilla Castle,Australia,Smooth Sliky Salty,2022-03-03,7406.0,118,3,62.76271186440678
+Roddy Speechley,India,Caramel Stuffed Bars,2022-05-30,8911.0,543,5,16.410681399631677
+Karlen McCaffrey,USA,Drinking Coco,2022-06-29,112.0,223,6,0.5022421524663677
+Andria Kimpton,Canada,Organic Choco Syrup,2022-01-04,8204.0,204,1,40.21568627450981
+Jehu Rudeforth,Australia,Drinking Coco,2022-01-14,2611.0,65,1,40.16923076923077
+Karlen McCaffrey,USA,Mint Chip Choco,2022-02-15,15652.0,53,2,295.3207547169811
+Curtice Advani,New Zealand,Spicy Special Slims,2022-01-10,4074.0,469,1,8.686567164179104
+Madelene Upcott,USA,White Choc,2022-05-04,12250.0,213,5,57.51173708920188
+Andria Kimpton,USA,Spicy Special Slims,2022-05-23,2366.0,5,5,473.2
+Barr Faughny,New Zealand,Fruit & Nut Bars,2022-04-26,1687.0,147,4,11.476190476190476
+Oby Sorrel,Canada,Organic Choco Syrup,2022-07-05,1232.0,74,7,16.64864864864865
+Madelene Upcott,UK,Organic Choco Syrup,2022-07-21,6965.0,163,7,42.73006134969325
+Dotty Strutley,USA,Mint Chip Choco,2022-02-21,5292.0,248,2,21.338709677419356
+Kelci Walkden,USA,Orange Choco,2022-02-03,1379.0,138,2,9.992753623188406
+Gigi Bohling,Australia,Caramel Stuffed Bars,2022-07-08,8001.0,151,7,52.98675496688742
+Mallorie Waber,India,50% Dark Bites,2022-05-31,588.0,139,5,4.23021582733813
+Van Tuxwell,New Zealand,Mint Chip Choco,2022-06-27,4046.0,103,6,39.28155339805825
+Van Tuxwell,India,50% Dark Bites,2022-05-13,5103.0,129,5,39.55813953488372
+Van Tuxwell,USA,Manuka Honey Choco,2022-05-31,2317.0,102,5,22.715686274509803
+Wilone O'Kielt,USA,Orange Choco,2022-02-28,7042.0,37,2,190.32432432432432
+Barr Faughny,New Zealand,Eclairs,2022-03-28,6713.0,31,3,216.5483870967742
+Gigi Bohling,USA,After Nines,2022-01-14,1848.0,227,1,8.140969162995594
+Barr Faughny,New Zealand,Mint Chip Choco,2022-02-21,6440.0,145,2,44.41379310344828
+Dennison Crosswaite,Canada,85% Dark Bars,2022-08-01,10885.0,90,8,120.94444444444444
+Beverie Moffet,New Zealand,Smooth Sliky Salty,2022-05-19,2387.0,59,5,40.45762711864407
+Husein Augar,USA,White Choc,2022-07-13,2030.0,60,7,33.833333333333336
+Andria Kimpton,Australia,Peanut Butter Cubes,2022-04-20,6678.0,148,4,45.12162162162162
+Dennison Crosswaite,India,85% Dark Bars,2022-06-30,4515.0,22,6,205.22727272727272
+Curtice Advani,UK,50% Dark Bites,2022-03-08,3374.0,142,3,23.760563380281692
+Gunar Cockshoot,USA,Fruit & Nut Bars,2022-03-09,5852.0,93,3,62.924731182795696
+Oby Sorrel,Canada,Raspberry Choco,2022-06-16,1750.0,208,6,8.413461538461538
+Gigi Bohling,UK,Drinking Coco,2022-06-30,5782.0,42,6,137.66666666666666
+Kelci Walkden,India,Mint Chip Choco,2022-07-28,2870.0,120,7,23.916666666666668
+Karlen McCaffrey,Canada,Peanut Butter Cubes,2022-08-12,3094.0,159,8,19.459119496855347
+Barr Faughny,UK,Mint Chip Choco,2022-07-07,3724.0,316,7,11.784810126582279
+Barr Faughny,USA,85% Dark Bars,2022-08-25,12761.0,47,8,271.51063829787233
+Husein Augar,Canada,Eclairs,2022-01-17,3696.0,233,1,15.86266094420601
+Jan Morforth,Australia,70% Dark Bites,2022-03-04,5222.0,384,3,13.598958333333334
+Marney O'Breen,New Zealand,Fruit & Nut Bars,2022-08-25,8939.0,4,8,2234.75
+Ches Bonnell,UK,Peanut Butter Cubes,2022-04-15,2156.0,260,4,8.292307692307693
+Kaine Padly,USA,Organic Choco Syrup,2022-03-11,2380.0,22,3,108.18181818181819
+Camilla Castle,USA,Raspberry Choco,2022-05-20,3339.0,18,5,185.5
+Brien Boise,New Zealand,Manuka Honey Choco,2022-06-14,14980.0,42,6,356.6666666666667
+Jehu Rudeforth,New Zealand,After Nines,2022-04-14,1512.0,73,4,20.71232876712329
+Jehu Rudeforth,USA,Smooth Sliky Salty,2022-07-07,6657.0,154,7,43.22727272727273
+Madelene Upcott,India,Mint Chip Choco,2022-08-24,3836.0,71,8,54.028169014084504
+Jehu Rudeforth,India,Eclairs,2022-02-24,8771.0,127,2,69.06299212598425
+Karlen McCaffrey,Canada,Raspberry Choco,2022-05-09,651.0,224,5,2.90625
+Kaine Padly,Australia,70% Dark Bites,2022-02-08,6706.0,223,2,30.071748878923767
+Roddy Speechley,UK,70% Dark Bites,2022-03-24,1421.0,284,3,5.003521126760563
+Rafaelita Blaksland,USA,Drinking Coco,2022-06-20,8526.0,73,6,116.79452054794521
+Mallorie Waber,Canada,Manuka Honey Choco,2022-03-07,1435.0,112,3,12.8125
+Kaine Padly,Australia,Fruit & Nut Bars,2022-06-20,7434.0,85,6,87.45882352941176
+Oby Sorrel,New Zealand,Organic Choco Syrup,2022-02-17,15316.0,270,2,56.72592592592593
+Madelene Upcott,UK,99% Dark & Pure,2022-01-26,10479.0,45,1,232.86666666666667
+Madelene Upcott,Australia,Mint Chip Choco,2022-05-02,2751.0,153,5,17.980392156862745
+Curtice Advani,Canada,99% Dark & Pure,2022-07-07,12586.0,7,7,1798.0
+Rafaelita Blaksland,Australia,Baker's Choco Chips,2022-08-22,2786.0,51,8,54.627450980392155
+Karlen McCaffrey,Australia,After Nines,2022-08-11,2303.0,67,8,34.37313432835821
+Marney O'Breen,UK,99% Dark & Pure,2022-01-13,8113.0,194,1,41.81958762886598
+Gunar Cockshoot,Australia,50% Dark Bites,2022-03-02,12271.0,116,3,105.78448275862068
+Marney O'Breen,Australia,Choco Coated Almonds,2022-07-27,11298.0,41,7,275.5609756097561
+Kelci Walkden,New Zealand,Drinking Coco,2022-03-10,15855.0,111,3,142.83783783783784
+Beverie Moffet,USA,85% Dark Bars,2022-08-23,12404.0,334,8,37.137724550898206
+Roddy Speechley,USA,Eclairs,2022-04-25,3990.0,155,4,25.741935483870968
+Dennison Crosswaite,UK,Milk Bars,2022-03-07,10808.0,407,3,26.555282555282556
+Wilone O'Kielt,UK,Organic Choco Syrup,2022-07-12,4858.0,52,7,93.42307692307692
+Madelene Upcott,USA,Orange Choco,2022-05-16,7742.0,138,5,56.10144927536232
+Gunar Cockshoot,India,Smooth Sliky Salty,2022-03-02,3752.0,70,3,53.6
+Marney O'Breen,New Zealand,85% Dark Bars,2022-05-30,1218.0,149,5,8.174496644295303
+Marney O'Breen,UK,Manuka Honey Choco,2022-06-10,10983.0,179,6,61.357541899441344
+Brien Boise,USA,99% Dark & Pure,2022-07-25,6769.0,353,7,19.175637393767705
+Beverie Moffet,New Zealand,Mint Chip Choco,2022-06-09,4361.0,97,6,44.95876288659794
+Dennison Crosswaite,USA,Milk Bars,2022-05-12,777.0,60,5,12.95
+Gunar Cockshoot,USA,Drinking Coco,2022-05-09,3843.0,5,5,768.6
+Brien Boise,Canada,Manuka Honey Choco,2022-08-09,6930.0,182,8,38.07692307692308
+Van Tuxwell,India,Choco Coated Almonds,2022-04-13,5733.0,114,4,50.28947368421053
+Andria Kimpton,USA,Caramel Stuffed Bars,2022-05-02,8393.0,46,5,182.45652173913044
+Dotty Strutley,USA,99% Dark & Pure,2022-08-09,3822.0,320,8,11.94375
+Camilla Castle,Australia,Raspberry Choco,2022-08-23,6342.0,178,8,35.62921348314607
+Gunar Cockshoot,India,Spicy Special Slims,2022-05-13,6510.0,170,5,38.294117647058826
+Karlen McCaffrey,USA,Manuka Honey Choco,2022-02-01,10171.0,67,2,151.80597014925374
+Camilla Castle,USA,50% Dark Bites,2022-06-23,5908.0,301,6,19.627906976744185
+Madelene Upcott,UK,Choco Coated Almonds,2022-05-24,10164.0,134,5,75.85074626865672
+Jan Morforth,Canada,Mint Chip Choco,2022-04-01,1064.0,211,4,5.042654028436019
+Camilla Castle,Canada,70% Dark Bites,2022-07-27,9716.0,151,7,64.34437086092716
+Ches Bonnell,India,Peanut Butter Cubes,2022-01-27,22050.0,208,1,106.00961538461539
+Jan Morforth,India,Choco Coated Almonds,2022-08-12,2541.0,134,8,18.96268656716418
+Gigi Bohling,Canada,Almond Choco,2022-02-01,9989.0,49,2,203.85714285714286
+Rafaelita Blaksland,India,After Nines,2022-03-02,4739.0,204,3,23.230392156862745
+Kelci Walkden,Australia,99% Dark & Pure,2022-06-30,3185.0,34,6,93.67647058823529
+Dotty Strutley,Australia,Spicy Special Slims,2022-01-17,8225.0,91,1,90.38461538461539
+Brien Boise,USA,Milk Bars,2022-07-07,14301.0,130,7,110.00769230769231
+Mallorie Waber,New Zealand,Mint Chip Choco,2022-01-31,1316.0,107,1,12.299065420560748
+Beverie Moffet,UK,99% Dark & Pure,2022-08-10,3486.0,121,8,28.8099173553719
+Beverie Moffet,USA,Peanut Butter Cubes,2022-08-18,13930.0,339,8,41.091445427728615
+Brien Boise,New Zealand,White Choc,2022-06-15,5509.0,321,6,17.161993769470406
+Marney O'Breen,USA,Baker's Choco Chips,2022-01-26,8470.0,9,1,941.1111111111111
+Kelci Walkden,USA,Spicy Special Slims,2022-04-29,77.0,69,4,1.1159420289855073
+Mallorie Waber,Canada,White Choc,2022-03-03,3381.0,72,3,46.958333333333336
+Kaine Padly,Australia,Almond Choco,2022-02-22,4102.0,392,2,10.464285714285714
+Oby Sorrel,USA,Smooth Sliky Salty,2022-03-04,3577.0,158,3,22.639240506329113
+Dennison Crosswaite,India,Smooth Sliky Salty,2022-07-07,2975.0,9,7,330.55555555555554
+Camilla Castle,New Zealand,Caramel Stuffed Bars,2022-06-17,4137.0,347,6,11.922190201729107
+Jan Morforth,Canada,Caramel Stuffed Bars,2022-08-02,9541.0,114,8,83.69298245614036
+Oby Sorrel,USA,Baker's Choco Chips,2022-08-12,8001.0,120,8,66.675
+Madelene Upcott,New Zealand,Peanut Butter Cubes,2022-01-28,5152.0,333,1,15.471471471471471
+Kelci Walkden,Australia,Orange Choco,2022-04-29,11116.0,432,4,25.73148148148148
+Marney O'Breen,Australia,Manuka Honey Choco,2022-04-05,13076.0,236,4,55.40677966101695
+Kaine Padly,Canada,Manuka Honey Choco,2022-01-18,10213.0,135,1,75.65185185185184
+Jehu Rudeforth,UK,Baker's Choco Chips,2022-05-16,2485.0,97,5,25.61855670103093
+Kelci Walkden,Australia,White Choc,2022-08-24,8715.0,168,8,51.875
+Curtice Advani,India,85% Dark Bars,2022-01-18,273.0,402,1,0.6791044776119403
+Kaine Padly,USA,Eclairs,2022-08-22,7623.0,10,8,762.3
+Gunar Cockshoot,UK,99% Dark & Pure,2022-03-07,7.0,84,3,0.08333333333333333
+Beverie Moffet,UK,Choco Coated Almonds,2022-03-04,3010.0,69,3,43.6231884057971
+Dotty Strutley,Canada,Manuka Honey Choco,2022-04-22,11550.0,111,4,104.05405405405405
+Kaine Padly,Australia,Milk Bars,2022-06-09,4046.0,89,6,45.46067415730337
+Jan Morforth,Canada,Fruit & Nut Bars,2022-07-25,8904.0,199,7,44.743718592964825
+Jan Morforth,India,Smooth Sliky Salty,2022-08-03,11298.0,89,8,126.9438202247191
+Rafaelita Blaksland,Australia,Manuka Honey Choco,2022-08-03,4396.0,131,8,33.55725190839695
+Jehu Rudeforth,UK,Milk Bars,2022-05-03,12068.0,227,5,53.16299559471366
+Husein Augar,Canada,After Nines,2022-01-19,9772.0,301,1,32.46511627906977
+Roddy Speechley,USA,50% Dark Bites,2022-02-11,10458.0,316,2,33.09493670886076
+Van Tuxwell,India,Almond Choco,2022-06-14,6426.0,390,6,16.476923076923075
+Kelci Walkden,USA,50% Dark Bites,2022-03-23,6188.0,223,3,27.748878923766817
+Madelene Upcott,Canada,85% Dark Bars,2022-02-17,7504.0,101,2,74.29702970297029
+Dennison Crosswaite,Canada,Smooth Sliky Salty,2022-03-17,1750.0,479,3,3.653444676409186
+Mallorie Waber,Australia,Spicy Special Slims,2022-06-29,5439.0,287,6,18.951219512195124
+Ches Bonnell,Canada,Choco Coated Almonds,2022-08-24,15547.0,269,8,57.795539033457246
+Gigi Bohling,Canada,Spicy Special Slims,2022-07-04,11956.0,277,7,43.16245487364621
+Roddy Speechley,New Zealand,Almond Choco,2022-03-28,2723.0,67,3,40.64179104477612
+Curtice Advani,India,Smooth Sliky Salty,2022-04-19,19327.0,135,4,143.16296296296295
+Ches Bonnell,New Zealand,Mint Chip Choco,2022-01-18,9058.0,229,1,39.55458515283843
+Van Tuxwell,New Zealand,Fruit & Nut Bars,2022-01-17,2996.0,88,1,34.04545454545455
+Andria Kimpton,New Zealand,Mint Chip Choco,2022-02-15,8848.0,211,2,41.93364928909953
+Andria Kimpton,UK,Milk Bars,2022-02-11,14336.0,293,2,48.9283276450512
+Camilla Castle,USA,Manuka Honey Choco,2022-03-21,16401.0,179,3,91.62569832402235
+Gunar Cockshoot,New Zealand,Almond Choco,2022-01-05,5173.0,129,1,40.10077519379845
+Brien Boise,India,Raspberry Choco,2022-05-30,6328.0,164,5,38.58536585365854
+Jehu Rudeforth,USA,99% Dark & Pure,2022-01-04,2534.0,219,1,11.570776255707763
+Beverie Moffet,Australia,Fruit & Nut Bars,2022-04-22,1435.0,258,4,5.562015503875969
+Gigi Bohling,Canada,Milk Bars,2022-02-10,3052.0,116,2,26.310344827586206
+Dotty Strutley,India,Spicy Special Slims,2022-08-12,910.0,204,8,4.46078431372549
+Gunar Cockshoot,USA,Organic Choco Syrup,2022-08-10,2331.0,321,8,7.261682242990654
+Kelci Walkden,Australia,Raspberry Choco,2022-06-07,679.0,56,6,12.125
+Jehu Rudeforth,India,Baker's Choco Chips,2022-06-06,2086.0,74,6,28.18918918918919
+Karlen McCaffrey,New Zealand,Baker's Choco Chips,2022-04-05,5012.0,189,4,26.51851851851852
+Wilone O'Kielt,USA,50% Dark Bites,2022-04-18,4501.0,131,4,34.3587786259542
+Andria Kimpton,India,50% Dark Bites,2022-01-31,13482.0,15,1,898.8
+Madelene Upcott,USA,Baker's Choco Chips,2022-08-22,5621.0,140,8,40.15
+Jehu Rudeforth,Australia,99% Dark & Pure,2022-02-25,10486.0,198,2,52.95959595959596
+Jan Morforth,Australia,Mint Chip Choco,2022-02-22,17626.0,103,2,171.126213592233
+Oby Sorrel,New Zealand,Milk Bars,2022-01-12,4494.0,187,1,24.032085561497325
+Brien Boise,UK,Almond Choco,2022-05-25,105.0,125,5,0.84
+Kelci Walkden,India,Smooth Sliky Salty,2022-02-01,2464.0,8,2,308.0
+Rafaelita Blaksland,UK,Eclairs,2022-04-27,1379.0,70,4,19.7
+Gigi Bohling,USA,Smooth Sliky Salty,2022-07-22,2583.0,126,7,20.5
+Curtice Advani,New Zealand,Mint Chip Choco,2022-01-26,3220.0,265,1,12.150943396226415
+Curtice Advani,USA,Mint Chip Choco,2022-08-24,4802.0,296,8,16.222972972972972
+Madelene Upcott,New Zealand,Fruit & Nut Bars,2022-01-18,5677.0,21,1,270.3333333333333
+Karlen McCaffrey,India,85% Dark Bars,2022-03-30,945.0,83,3,11.385542168674698
+Ches Bonnell,Australia,Caramel Stuffed Bars,2022-01-17,8757.0,162,1,54.05555555555556
+Kelci Walkden,USA,Fruit & Nut Bars,2022-02-17,4816.0,145,2,33.213793103448275
+Kelci Walkden,Canada,Peanut Butter Cubes,2022-04-08,7532.0,44,4,171.1818181818182
+Gigi Bohling,Canada,Drinking Coco,2022-07-06,3549.0,82,7,43.28048780487805
+Husein Augar,India,Fruit & Nut Bars,2022-04-04,4340.0,226,4,19.20353982300885
+Jan Morforth,New Zealand,Organic Choco Syrup,2022-03-02,1799.0,207,3,8.690821256038648
+Gigi Bohling,New Zealand,Raspberry Choco,2022-08-09,1127.0,176,8,6.403409090909091
+Dennison Crosswaite,Australia,Milk Bars,2022-06-09,10038.0,286,6,35.0979020979021
+Ches Bonnell,UK,Caramel Stuffed Bars,2022-06-02,2926.0,300,6,9.753333333333334
+Van Tuxwell,USA,Fruit & Nut Bars,2022-07-05,6279.0,235,7,26.719148936170214
+Andria Kimpton,Canada,Eclairs,2022-08-11,308.0,125,8,2.464
+Madelene Upcott,India,Choco Coated Almonds,2022-02-11,3500.0,145,2,24.137931034482758
+Kelci Walkden,New Zealand,Spicy Special Slims,2022-08-11,658.0,65,8,10.123076923076923
+Roddy Speechley,Australia,Drinking Coco,2022-05-12,12565.0,102,5,123.18627450980392
+Wilone O'Kielt,USA,Milk Bars,2022-07-15,5012.0,93,7,53.89247311827957
+Andria Kimpton,India,Organic Choco Syrup,2022-01-18,3955.0,134,1,29.51492537313433
+Madelene Upcott,UK,Fruit & Nut Bars,2022-01-05,8512.0,189,1,45.03703703703704
+Curtice Advani,Australia,50% Dark Bites,2022-06-29,504.0,232,6,2.1724137931034484
+Brien Boise,Canada,Raspberry Choco,2022-06-14,2800.0,45,6,62.22222222222222
+Gunar Cockshoot,India,Mint Chip Choco,2022-08-08,4256.0,67,8,63.52238805970149
+Dennison Crosswaite,India,Mint Chip Choco,2022-03-23,13573.0,138,3,98.35507246376811
+Barr Faughny,India,Caramel Stuffed Bars,2022-01-04,6566.0,99,1,66.32323232323232
+Brien Boise,India,Milk Bars,2022-02-22,13503.0,251,2,53.79681274900398
+Beverie Moffet,UK,Spicy Special Slims,2022-02-17,8680.0,252,2,34.44444444444444
+Barr Faughny,USA,Almond Choco,2022-02-03,385.0,78,2,4.935897435897436
+Van Tuxwell,Canada,Raspberry Choco,2022-03-17,1267.0,130,3,9.746153846153845
+Wilone O'Kielt,Australia,Baker's Choco Chips,2022-01-25,2961.0,154,1,19.227272727272727
+Brien Boise,Australia,Milk Bars,2022-07-27,1981.0,52,7,38.09615384615385
+Husein Augar,Australia,Fruit & Nut Bars,2022-01-28,7959.0,53,1,150.16981132075472
+Madelene Upcott,Australia,Organic Choco Syrup,2022-07-05,10794.0,50,7,215.88
+Van Tuxwell,India,White Choc,2022-03-15,1897.0,44,3,43.11363636363637
+Gunar Cockshoot,Canada,After Nines,2022-08-04,2744.0,200,8,13.72
+Jan Morforth,USA,Fruit & Nut Bars,2022-06-27,4382.0,361,6,12.138504155124654
+Jan Morforth,Canada,After Nines,2022-07-13,4515.0,172,7,26.25
+Barr Faughny,New Zealand,Manuka Honey Choco,2022-02-24,5474.0,239,2,22.90376569037657
+Karlen McCaffrey,New Zealand,85% Dark Bars,2022-06-28,6069.0,55,6,110.34545454545454
+Oby Sorrel,Australia,85% Dark Bars,2022-06-30,6944.0,27,6,257.18518518518516
+Curtice Advani,Canada,Choco Coated Almonds,2022-08-18,5859.0,7,8,837.0
+Kaine Padly,India,70% Dark Bites,2022-01-24,12173.0,301,1,40.44186046511628
+Beverie Moffet,USA,White Choc,2022-03-11,5292.0,134,3,39.492537313432834
+Ches Bonnell,New Zealand,After Nines,2022-06-23,5705.0,350,6,16.3
+Husein Augar,India,Spicy Special Slims,2022-08-22,2492.0,33,8,75.51515151515152
+Gunar Cockshoot,Canada,50% Dark Bites,2022-01-04,3024.0,23,1,131.47826086956522
+Curtice Advani,India,Milk Bars,2022-04-05,3437.0,201,4,17.09950248756219
+Beverie Moffet,India,Milk Bars,2022-04-15,1869.0,323,4,5.786377708978328
+Husein Augar,Australia,White Choc,2022-05-11,3171.0,220,5,14.413636363636364
+Andria Kimpton,Canada,Manuka Honey Choco,2022-07-21,4858.0,488,7,9.954918032786885
+Jan Morforth,New Zealand,Orange Choco,2022-02-11,1225.0,84,2,14.583333333333334
+Andria Kimpton,Canada,Smooth Sliky Salty,2022-07-08,1155.0,79,7,14.620253164556962
+Gunar Cockshoot,UK,Raspberry Choco,2022-08-11,6811.0,344,8,19.799418604651162
+Husein Augar,New Zealand,After Nines,2022-08-04,6433.0,7,8,919.0
+Andria Kimpton,New Zealand,Orange Choco,2022-06-14,8169.0,88,6,92.82954545454545
+Dennison Crosswaite,UK,Baker's Choco Chips,2022-01-17,2275.0,275,1,8.272727272727273
+Jehu Rudeforth,Canada,Orange Choco,2022-06-23,3857.0,512,6,7.533203125
+Jehu Rudeforth,UK,Smooth Sliky Salty,2022-08-24,1463.0,113,8,12.946902654867257
+Andria Kimpton,UK,Caramel Stuffed Bars,2022-06-07,7924.0,275,6,28.814545454545456
+Jan Morforth,UK,White Choc,2022-06-22,8799.0,47,6,187.2127659574468
+Dotty Strutley,USA,Fruit & Nut Bars,2022-07-13,2898.0,276,7,10.5
+Kelci Walkden,UK,Choco Coated Almonds,2022-05-24,9506.0,212,5,44.839622641509436
+Gunar Cockshoot,New Zealand,After Nines,2022-08-09,7175.0,145,8,49.48275862068966
+Kaine Padly,Canada,85% Dark Bars,2022-04-06,1729.0,31,4,55.774193548387096
+Jan Morforth,New Zealand,Manuka Honey Choco,2022-07-28,1589.0,271,7,5.863468634686347
+Gunar Cockshoot,New Zealand,Raspberry Choco,2022-08-24,630.0,52,8,12.115384615384615
+Van Tuxwell,Australia,99% Dark & Pure,2022-01-17,112.0,128,1,0.875
+Curtice Advani,USA,Drinking Coco,2022-02-07,5187.0,142,2,36.528169014084504
+Brien Boise,Australia,Spicy Special Slims,2022-05-09,6223.0,256,5,24.30859375
+Mallorie Waber,New Zealand,85% Dark Bars,2022-06-06,7714.0,106,6,72.77358490566037
+Wilone O'Kielt,USA,Choco Coated Almonds,2022-06-06,9457.0,6,6,1576.1666666666667
+Beverie Moffet,New Zealand,Organic Choco Syrup,2022-05-24,6678.0,226,5,29.548672566371682
+Gunar Cockshoot,UK,50% Dark Bites,2022-01-13,2107.0,121,1,17.41322314049587
+Marney O'Breen,USA,Raspberry Choco,2022-05-23,6069.0,151,5,40.19205298013245
+Jehu Rudeforth,UK,White Choc,2022-06-29,1862.0,284,6,6.556338028169014
+Jehu Rudeforth,New Zealand,85% Dark Bars,2022-03-11,6972.0,89,3,78.33707865168539
+Dotty Strutley,USA,85% Dark Bars,2022-04-25,10220.0,508,4,20.118110236220474
+Rafaelita Blaksland,Australia,Smooth Sliky Salty,2022-05-30,3969.0,243,5,16.333333333333332
+Curtice Advani,India,Manuka Honey Choco,2022-05-23,1547.0,170,5,9.1
+Mallorie Waber,USA,Peanut Butter Cubes,2022-05-23,1162.0,18,5,64.55555555555556
+Van Tuxwell,Canada,Peanut Butter Cubes,2022-06-24,6342.0,282,6,22.48936170212766
+Kelci Walkden,New Zealand,Smooth Sliky Salty,2022-03-11,10633.0,277,3,38.38628158844765
+Rafaelita Blaksland,USA,Smooth Sliky Salty,2022-07-27,15057.0,212,7,71.02358490566037
+Rafaelita Blaksland,USA,White Choc,2022-08-16,4704.0,126,8,37.333333333333336
+Roddy Speechley,Canada,Smooth Sliky Salty,2022-03-07,9338.0,11,3,848.9090909090909
+Curtice Advani,New Zealand,After Nines,2022-04-05,7959.0,30,4,265.3
+Camilla Castle,India,85% Dark Bars,2022-05-04,9023.0,51,5,176.92156862745097
+Ches Bonnell,USA,Choco Coated Almonds,2022-01-04,14525.0,92,1,157.8804347826087
+Marney O'Breen,Australia,Baker's Choco Chips,2022-01-13,5810.0,101,1,57.524752475247524
+Wilone O'Kielt,New Zealand,Fruit & Nut Bars,2022-07-11,6426.0,98,7,65.57142857142857
+Kaine Padly,Australia,Mint Chip Choco,2022-05-17,4403.0,159,5,27.69182389937107
+Camilla Castle,New Zealand,Peanut Butter Cubes,2022-07-21,1582.0,62,7,25.516129032258064
+Curtice Advani,Canada,Organic Choco Syrup,2022-02-22,791.0,22,2,35.95454545454545
+Jan Morforth,India,99% Dark & Pure,2022-05-23,9100.0,187,5,48.663101604278076
+Rafaelita Blaksland,Canada,Drinking Coco,2022-07-12,9884.0,200,7,49.42
+Jan Morforth,UK,Orange Choco,2022-06-15,3780.0,201,6,18.80597014925373
+Barr Faughny,New Zealand,50% Dark Bites,2022-06-23,4557.0,308,6,14.795454545454545
+Curtice Advani,Australia,Eclairs,2022-03-25,5796.0,55,3,105.38181818181818
+Jan Morforth,India,Caramel Stuffed Bars,2022-07-04,84.0,153,7,0.5490196078431373
+Andria Kimpton,UK,White Choc,2022-05-12,9037.0,101,5,89.47524752475248
+Camilla Castle,New Zealand,Raspberry Choco,2022-04-04,4746.0,137,4,34.64233576642336
+Madelene Upcott,Australia,Orange Choco,2022-04-15,6713.0,398,4,16.866834170854272
+Roddy Speechley,Canada,Eclairs,2022-03-08,6237.0,88,3,70.875
+Karlen McCaffrey,India,White Choc,2022-01-17,7483.0,232,1,32.25431034482759
+Wilone O'Kielt,India,Mint Chip Choco,2022-08-22,1309.0,51,8,25.666666666666668
+Andria Kimpton,UK,99% Dark & Pure,2022-07-25,1155.0,66,7,17.5
+Marney O'Breen,UK,50% Dark Bites,2022-06-14,2989.0,124,6,24.10483870967742
+Ches Bonnell,India,Choco Coated Almonds,2022-04-05,9625.0,78,4,123.3974358974359
+Madelene Upcott,UK,Raspberry Choco,2022-08-26,7357.0,341,8,21.574780058651026
+Wilone O'Kielt,Australia,50% Dark Bites,2022-08-03,10031.0,114,8,87.99122807017544
+Gigi Bohling,Canada,White Choc,2022-07-11,6587.0,4,7,1646.75
+Wilone O'Kielt,New Zealand,Eclairs,2022-03-11,3311.0,22,3,150.5
+Brien Boise,UK,Peanut Butter Cubes,2022-01-10,15330.0,30,1,511.0
+Roddy Speechley,UK,Baker's Choco Chips,2022-04-04,14028.0,351,4,39.965811965811966
+Karlen McCaffrey,Australia,50% Dark Bites,2022-01-17,6678.0,708,1,9.432203389830509
+Marney O'Breen,New Zealand,Organic Choco Syrup,2022-07-08,8624.0,50,7,172.48
+Jan Morforth,UK,Organic Choco Syrup,2022-04-12,1197.0,356,4,3.3623595505617976
+Rafaelita Blaksland,Canada,Fruit & Nut Bars,2022-08-24,483.0,185,8,2.610810810810811
+Ches Bonnell,UK,Choco Coated Almonds,2022-06-07,1687.0,236,6,7.148305084745763
+Gunar Cockshoot,Canada,Almond Choco,2022-07-28,1309.0,30,7,43.63333333333333
+Husein Augar,USA,99% Dark & Pure,2022-02-21,9534.0,111,2,85.89189189189189
+Dennison Crosswaite,Canada,Mint Chip Choco,2022-04-08,1694.0,289,4,5.86159169550173
+Brien Boise,UK,Manuka Honey Choco,2022-06-28,70.0,103,6,0.6796116504854369
+Van Tuxwell,UK,Baker's Choco Chips,2022-03-24,2443.0,20,3,122.15
+Barr Faughny,Australia,Caramel Stuffed Bars,2022-07-29,2933.0,55,7,53.32727272727273
+Dennison Crosswaite,USA,Eclairs,2022-05-25,2044.0,90,5,22.711111111111112
+Gigi Bohling,Australia,Raspberry Choco,2022-03-30,6524.0,303,3,21.53135313531353
+Dennison Crosswaite,USA,Organic Choco Syrup,2022-07-18,12656.0,126,7,100.44444444444444
+Beverie Moffet,Canada,Orange Choco,2022-05-10,8722.0,109,5,80.01834862385321
+Mallorie Waber,Australia,Choco Coated Almonds,2022-03-18,15750.0,92,3,171.19565217391303
+Ches Bonnell,India,Caramel Stuffed Bars,2022-06-15,6839.0,56,6,122.125
+Van Tuxwell,Canada,50% Dark Bites,2022-05-12,13685.0,58,5,235.94827586206895
+Kelci Walkden,New Zealand,Baker's Choco Chips,2022-06-23,2912.0,110,6,26.472727272727273
+Beverie Moffet,India,Spicy Special Slims,2022-04-21,3339.0,171,4,19.526315789473685
+Gigi Bohling,Australia,Almond Choco,2022-08-17,910.0,117,8,7.777777777777778
+Rafaelita Blaksland,New Zealand,Eclairs,2022-02-07,19481.0,51,2,381.98039215686276
+Kelci Walkden,Canada,Smooth Sliky Salty,2022-03-17,8099.0,118,3,68.63559322033899
+Jan Morforth,India,Baker's Choco Chips,2022-08-01,13727.0,79,8,173.7594936708861
+Jehu Rudeforth,Australia,Milk Bars,2022-03-18,8659.0,29,3,298.58620689655174
+Gigi Bohling,Canada,Fruit & Nut Bars,2022-06-14,5782.0,103,6,56.13592233009709
+Beverie Moffet,UK,Eclairs,2022-04-22,8463.0,155,4,54.6
+Marney O'Breen,New Zealand,Eclairs,2022-01-18,4914.0,31,1,158.51612903225808
+Husein Augar,Australia,99% Dark & Pure,2022-08-26,3087.0,128,8,24.1171875
+Gunar Cockshoot,New Zealand,Fruit & Nut Bars,2022-06-10,9205.0,419,6,21.968973747016708
+Curtice Advani,Canada,70% Dark Bites,2022-01-31,2303.0,7,1,329.0
+Kelci Walkden,New Zealand,Manuka Honey Choco,2022-04-08,1358.0,106,4,12.81132075471698
+Dotty Strutley,Australia,Baker's Choco Chips,2022-06-07,3605.0,68,6,53.01470588235294
+Barr Faughny,Australia,85% Dark Bars,2022-02-10,8498.0,44,2,193.13636363636363
+Beverie Moffet,Australia,50% Dark Bites,2022-05-16,700.0,457,5,1.5317286652078774
+Gunar Cockshoot,India,Baker's Choco Chips,2022-03-18,2191.0,524,3,4.181297709923665
+Van Tuxwell,Australia,50% Dark Bites,2022-07-13,644.0,137,7,4.700729927007299
+Oby Sorrel,USA,Manuka Honey Choco,2022-07-25,4340.0,86,7,50.46511627906977
+Van Tuxwell,Canada,Choco Coated Almonds,2022-08-19,2282.0,296,8,7.70945945945946
+Karlen McCaffrey,Canada,70% Dark Bites,2022-06-24,7714.0,597,6,12.921273031825796
+Kelci Walkden,Canada,Fruit & Nut Bars,2022-06-20,826.0,149,6,5.543624161073826
+Camilla Castle,India,99% Dark & Pure,2022-08-02,203.0,207,8,0.9806763285024155
+Madelene Upcott,New Zealand,70% Dark Bites,2022-02-22,13356.0,93,2,143.61290322580646
+Mallorie Waber,New Zealand,Orange Choco,2022-02-01,6510.0,23,2,283.04347826086956
+Jan Morforth,Canada,70% Dark Bites,2022-02-14,5894.0,305,2,19.324590163934428
+Kelci Walkden,Australia,Milk Bars,2022-02-24,7910.0,125,2,63.28
+Dennison Crosswaite,India,Orange Choco,2022-03-18,784.0,129,3,6.077519379844961
+Husein Augar,UK,Eclairs,2022-08-30,1750.0,252,8,6.944444444444445
+Gigi Bohling,USA,Peanut Butter Cubes,2022-05-09,280.0,75,5,3.7333333333333334
+Wilone O'Kielt,USA,Smooth Sliky Salty,2022-01-18,504.0,87,1,5.793103448275862
+Curtice Advani,India,White Choc,2022-07-04,7154.0,342,7,20.91812865497076
+Oby Sorrel,New Zealand,Spicy Special Slims,2022-06-03,1617.0,13,6,124.38461538461539
+Beverie Moffet,New Zealand,Peanut Butter Cubes,2022-02-23,10822.0,30,2,360.73333333333335
+Dotty Strutley,New Zealand,99% Dark & Pure,2022-05-09,10724.0,203,5,52.827586206896555
+Kelci Walkden,India,70% Dark Bites,2022-06-06,3640.0,106,6,34.339622641509436
+Kelci Walkden,India,Drinking Coco,2022-07-04,7532.0,234,7,32.18803418803419
+Brien Boise,New Zealand,Drinking Coco,2022-06-06,1582.0,100,6,15.82
+Dotty Strutley,Australia,Almond Choco,2022-05-13,1456.0,91,5,16.0
+Wilone O'Kielt,New Zealand,Organic Choco Syrup,2022-01-31,2016.0,277,1,7.277978339350181
+Ches Bonnell,New Zealand,Caramel Stuffed Bars,2022-06-30,7588.0,42,6,180.66666666666666
+Barr Faughny,Canada,Manuka Honey Choco,2022-08-25,3402.0,249,8,13.662650602409638
+Gigi Bohling,New Zealand,Smooth Sliky Salty,2022-01-10,700.0,97,1,7.216494845360825
+Brien Boise,USA,Manuka Honey Choco,2022-08-22,1904.0,8,8,238.0
+Roddy Speechley,New Zealand,85% Dark Bars,2022-04-14,4844.0,275,4,17.614545454545453
+Oby Sorrel,UK,Smooth Sliky Salty,2022-05-31,9625.0,313,5,30.750798722044728
+Oby Sorrel,UK,Raspberry Choco,2022-04-08,4599.0,323,4,14.238390092879257
+Roddy Speechley,USA,Drinking Coco,2022-02-21,3003.0,155,2,19.374193548387098
+Andria Kimpton,Australia,Manuka Honey Choco,2022-03-30,9744.0,377,3,25.846153846153847
+Mallorie Waber,India,Raspberry Choco,2022-03-02,1400.0,2,3,700.0
+Jehu Rudeforth,USA,Orange Choco,2022-07-28,364.0,170,7,2.1411764705882352
+Kaine Padly,New Zealand,70% Dark Bites,2022-03-24,7231.0,38,3,190.28947368421052
+Curtice Advani,Australia,After Nines,2022-08-11,63.0,105,8,0.6
+Husein Augar,UK,Almond Choco,2022-05-17,8309.0,166,5,50.05421686746988
+Kaine Padly,Canada,Choco Coated Almonds,2022-05-18,3164.0,164,5,19.29268292682927
+Roddy Speechley,UK,Peanut Butter Cubes,2022-08-17,5691.0,171,8,33.280701754385966
+Ches Bonnell,New Zealand,Eclairs,2022-04-04,490.0,49,4,10.0
+Brien Boise,India,85% Dark Bars,2022-08-09,18032.0,205,8,87.9609756097561
+Brien Boise,New Zealand,Organic Choco Syrup,2022-01-17,637.0,313,1,2.0351437699680512
+Andria Kimpton,Canada,White Choc,2022-02-14,4067.0,29,2,140.24137931034483
+Gigi Bohling,New Zealand,Orange Choco,2022-05-16,8204.0,307,5,26.72312703583062
+Ches Bonnell,Canada,Smooth Sliky Salty,2022-03-16,9870.0,121,3,81.5702479338843
+Husein Augar,Canada,70% Dark Bites,2022-01-31,5131.0,285,1,18.003508771929823
+Barr Faughny,Canada,Organic Choco Syrup,2022-03-10,1141.0,205,3,5.565853658536585
+Oby Sorrel,UK,Organic Choco Syrup,2022-06-30,7980.0,157,6,50.82802547770701
+Van Tuxwell,New Zealand,Eclairs,2022-03-01,5229.0,182,3,28.73076923076923
+Mallorie Waber,UK,Drinking Coco,2022-05-27,3423.0,100,5,34.23
+Oby Sorrel,UK,Milk Bars,2022-07-11,6468.0,223,7,29.004484304932735
+Karlen McCaffrey,New Zealand,Mint Chip Choco,2022-03-02,4326.0,61,3,70.91803278688525
+Jehu Rudeforth,USA,Raspberry Choco,2022-03-04,7154.0,133,3,53.78947368421053
+Kelci Walkden,UK,85% Dark Bars,2022-06-23,3997.0,228,6,17.530701754385966
+Kelci Walkden,USA,Almond Choco,2022-01-27,5180.0,233,1,22.23175965665236
+Marney O'Breen,Canada,Orange Choco,2022-01-14,2723.0,425,1,6.407058823529412
+Dennison Crosswaite,India,Fruit & Nut Bars,2022-07-29,952.0,24,7,39.666666666666664
+Brien Boise,Canada,Smooth Sliky Salty,2022-05-13,5691.0,495,5,11.496969696969696
+Barr Faughny,Canada,Baker's Choco Chips,2022-02-03,10969.0,170,2,64.52352941176471
+Brien Boise,India,Smooth Sliky Salty,2022-05-27,5964.0,26,5,229.3846153846154
+Jan Morforth,Australia,Drinking Coco,2022-02-18,2821.0,24,2,117.54166666666667
+Brien Boise,India,Spicy Special Slims,2022-01-28,1302.0,33,1,39.45454545454545
+Van Tuxwell,UK,Eclairs,2022-06-29,5474.0,109,6,50.22018348623853
+Wilone O'Kielt,India,Caramel Stuffed Bars,2022-01-13,4179.0,276,1,15.141304347826088
+Jehu Rudeforth,UK,After Nines,2022-06-27,1946.0,164,6,11.865853658536585
+Barr Faughny,Canada,White Choc,2022-03-29,4291.0,1,3,4291.0
+Gunar Cockshoot,India,Organic Choco Syrup,2022-06-03,7196.0,160,6,44.975
+Mallorie Waber,Canada,Smooth Sliky Salty,2022-03-21,1939.0,98,3,19.785714285714285
+Mallorie Waber,India,Eclairs,2022-04-12,10437.0,46,4,226.8913043478261
+Rafaelita Blaksland,Australia,Raspberry Choco,2022-01-19,6916.0,259,1,26.7027027027027
+Karlen McCaffrey,UK,50% Dark Bites,2022-04-06,3647.0,310,4,11.764516129032257
+Kaine Padly,Australia,50% Dark Bites,2022-08-02,8995.0,78,8,115.32051282051282
+Gigi Bohling,Australia,Eclairs,2022-04-12,7252.0,136,4,53.3235294117647
+Oby Sorrel,India,Drinking Coco,2022-07-21,16380.0,130,7,126.0
+Van Tuxwell,New Zealand,Baker's Choco Chips,2022-03-22,9660.0,24,3,402.5
+Husein Augar,India,Peanut Butter Cubes,2022-05-09,4522.0,5,5,904.4
+Andria Kimpton,Australia,Baker's Choco Chips,2022-08-09,329.0,109,8,3.018348623853211
+Madelene Upcott,Canada,Choco Coated Almonds,2022-07-20,3458.0,294,7,11.761904761904763
+Brien Boise,India,70% Dark Bites,2022-04-14,4641.0,413,4,11.23728813559322
+Jehu Rudeforth,Canada,White Choc,2022-01-25,4627.0,136,1,34.02205882352941
+Andria Kimpton,Australia,Almond Choco,2022-04-25,3192.0,175,4,18.24
+Dotty Strutley,Canada,After Nines,2022-01-17,252.0,237,1,1.0632911392405062
+Karlen McCaffrey,USA,Eclairs,2022-08-15,868.0,125,8,6.944
+Karlen McCaffrey,Canada,Fruit & Nut Bars,2022-06-02,210.0,16,6,13.125
+Gunar Cockshoot,USA,85% Dark Bars,2022-06-30,7007.0,135,6,51.903703703703705
+Dotty Strutley,New Zealand,Raspberry Choco,2022-02-10,5845.0,91,2,64.23076923076923
+Marney O'Breen,Canada,Caramel Stuffed Bars,2022-02-23,1372.0,614,2,2.234527687296417
+Dennison Crosswaite,India,Organic Choco Syrup,2022-01-27,8428.0,216,1,39.01851851851852
+Camilla Castle,UK,Mint Chip Choco,2022-05-26,4977.0,317,5,15.700315457413248
+Brien Boise,USA,70% Dark Bites,2022-04-14,1694.0,21,4,80.66666666666667
+Madelene Upcott,Australia,99% Dark & Pure,2022-08-01,4326.0,154,8,28.09090909090909
+Mallorie Waber,Australia,Eclairs,2022-08-22,9527.0,222,8,42.914414414414416
+Marney O'Breen,India,99% Dark & Pure,2022-07-22,10766.0,157,7,68.5732484076433
+Husein Augar,USA,Fruit & Nut Bars,2022-04-28,1288.0,27,4,47.7037037037037
+Kelci Walkden,Australia,Almond Choco,2022-05-30,4879.0,350,5,13.94
+Ches Bonnell,USA,Milk Bars,2022-07-21,2408.0,157,7,15.337579617834395
+Jan Morforth,UK,Caramel Stuffed Bars,2022-08-02,3094.0,468,8,6.611111111111111
+Brien Boise,New Zealand,70% Dark Bites,2022-06-15,7231.0,130,6,55.62307692307692
+Oby Sorrel,India,85% Dark Bars,2022-07-05,8981.0,130,7,69.08461538461539
+Kaine Padly,New Zealand,Smooth Sliky Salty,2022-04-12,7.0,518,4,0.013513513513513514
+Gigi Bohling,Australia,70% Dark Bites,2022-08-18,1372.0,105,8,13.066666666666666
+Jan Morforth,UK,50% Dark Bites,2022-01-12,5250.0,293,1,17.918088737201366
+Gunar Cockshoot,Canada,White Choc,2022-08-11,7560.0,15,8,504.0
+Jehu Rudeforth,Australia,Spicy Special Slims,2022-01-13,5012.0,384,1,13.052083333333334
+Husein Augar,UK,Baker's Choco Chips,2022-04-29,3038.0,135,4,22.503703703703703
+Rafaelita Blaksland,New Zealand,After Nines,2022-07-07,1099.0,92,7,11.945652173913043
+Madelene Upcott,New Zealand,Mint Chip Choco,2022-03-11,7413.0,4,3,1853.25
+Madelene Upcott,UK,70% Dark Bites,2022-02-16,5397.0,239,2,22.581589958158997
+Barr Faughny,Australia,Organic Choco Syrup,2022-01-07,2303.0,33,1,69.78787878787878
+Beverie Moffet,New Zealand,Drinking Coco,2022-01-12,1141.0,518,1,2.2027027027027026
+Beverie Moffet,India,Eclairs,2022-06-09,10325.0,147,6,70.23809523809524
+Andria Kimpton,India,Eclairs,2022-05-16,2149.0,84,5,25.583333333333332
+Gigi Bohling,UK,85% Dark Bars,2022-06-23,12362.0,94,6,131.51063829787233
+Roddy Speechley,UK,Raspberry Choco,2022-01-28,12635.0,194,1,65.12886597938144
+Dotty Strutley,UK,Mint Chip Choco,2022-07-14,2443.0,216,7,11.310185185185185
+Barr Faughny,Canada,Drinking Coco,2022-04-18,6237.0,247,4,25.251012145748987
+Oby Sorrel,USA,Milk Bars,2022-06-14,1736.0,79,6,21.974683544303797
+Oby Sorrel,UK,Orange Choco,2022-04-15,7315.0,237,4,30.864978902953588
+Curtice Advani,Canada,Peanut Butter Cubes,2022-05-19,4935.0,63,5,78.33333333333333
+Gigi Bohling,India,White Choc,2022-04-13,1393.0,172,4,8.098837209302326
+Husein Augar,Canada,Choco Coated Almonds,2022-08-15,3381.0,408,8,8.286764705882353
+Wilone O'Kielt,India,Choco Coated Almonds,2022-08-22,2933.0,233,8,12.587982832618026
+Wilone O'Kielt,New Zealand,Baker's Choco Chips,2022-04-22,3836.0,59,4,65.01694915254237
+Kaine Padly,UK,Choco Coated Almonds,2022-08-03,8022.0,123,8,65.21951219512195
+Dennison Crosswaite,New Zealand,Organic Choco Syrup,2022-01-04,371.0,229,1,1.6200873362445414
+Kelci Walkden,Canada,After Nines,2022-01-13,16702.0,198,1,84.35353535353535
+Van Tuxwell,Australia,Baker's Choco Chips,2022-05-11,13258.0,32,5,414.3125
+Husein Augar,New Zealand,Peanut Butter Cubes,2022-02-16,2058.0,236,2,8.720338983050848
+Kaine Padly,UK,Caramel Stuffed Bars,2022-05-20,10192.0,67,5,152.11940298507463
+Jehu Rudeforth,UK,Drinking Coco,2022-02-03,7140.0,438,2,16.301369863013697
+Beverie Moffet,India,Manuka Honey Choco,2022-05-06,9835.0,167,5,58.89221556886228
+Gunar Cockshoot,UK,Choco Coated Almonds,2022-06-30,5775.0,135,6,42.77777777777778
+Gunar Cockshoot,UK,Smooth Sliky Salty,2022-03-22,749.0,148,3,5.0608108108108105
+Camilla Castle,Canada,Orange Choco,2022-02-17,7770.0,54,2,143.88888888888889
+Jehu Rudeforth,UK,85% Dark Bars,2022-07-07,5502.0,64,7,85.96875
+Oby Sorrel,UK,70% Dark Bites,2022-03-16,6223.0,181,3,34.38121546961326
+Kelci Walkden,UK,99% Dark & Pure,2022-08-12,3507.0,114,8,30.763157894736842
+Gigi Bohling,New Zealand,After Nines,2022-01-21,5600.0,181,1,30.939226519337016
+Oby Sorrel,Australia,50% Dark Bites,2022-05-06,721.0,151,5,4.774834437086093
+Oby Sorrel,Canada,50% Dark Bites,2022-06-24,6615.0,137,6,48.284671532846716
+Barr Faughny,USA,White Choc,2022-05-05,7420.0,163,5,45.52147239263804
+Rafaelita Blaksland,New Zealand,99% Dark & Pure,2022-03-25,3164.0,84,3,37.666666666666664
+Curtice Advani,Australia,Caramel Stuffed Bars,2022-02-14,9114.0,140,2,65.1
+Curtice Advani,New Zealand,85% Dark Bars,2022-05-12,5404.0,187,5,28.898395721925134
+Barr Faughny,New Zealand,Smooth Sliky Salty,2022-01-25,3990.0,169,1,23.609467455621303
+Ches Bonnell,UK,85% Dark Bars,2022-06-28,14924.0,12,6,1243.6666666666667
+Dennison Crosswaite,Australia,Drinking Coco,2022-07-13,7091.0,194,7,36.55154639175258
+Roddy Speechley,USA,Milk Bars,2022-05-16,2807.0,252,5,11.13888888888889
+Jan Morforth,India,After Nines,2022-03-14,6496.0,168,3,38.666666666666664
+Gunar Cockshoot,USA,After Nines,2022-08-15,3738.0,261,8,14.32183908045977
+Ches Bonnell,India,Orange Choco,2022-02-16,1190.0,256,2,4.6484375
+Mallorie Waber,UK,Manuka Honey Choco,2022-06-15,8379.0,43,6,194.86046511627907
+Barr Faughny,Australia,Raspberry Choco,2022-05-27,9268.0,100,5,92.68
+Wilone O'Kielt,USA,Drinking Coco,2022-06-14,1029.0,98,6,10.5
+Wilone O'Kielt,India,Eclairs,2022-02-25,3549.0,76,2,46.69736842105263
+Wilone O'Kielt,India,After Nines,2022-08-04,12026.0,262,8,45.900763358778626
+Kelci Walkden,India,99% Dark & Pure,2022-06-28,2303.0,244,6,9.438524590163935
+Gunar Cockshoot,Canada,Spicy Special Slims,2022-04-05,13405.0,12,4,1117.0833333333333
+Madelene Upcott,Canada,Peanut Butter Cubes,2022-07-05,14763.0,113,7,130.64601769911505
+Kaine Padly,New Zealand,Eclairs,2022-01-20,12894.0,48,1,268.625
+Ches Bonnell,New Zealand,Drinking Coco,2022-02-16,8302.0,131,2,63.37404580152672
+Curtice Advani,UK,Drinking Coco,2022-07-12,455.0,174,7,2.6149425287356323
+Kelci Walkden,India,Raspberry Choco,2022-06-16,8183.0,254,6,32.21653543307087
+Dotty Strutley,Australia,Choco Coated Almonds,2022-04-13,1645.0,284,4,5.792253521126761
+Kaine Padly,UK,50% Dark Bites,2022-02-21,3143.0,67,2,46.91044776119403
+Roddy Speechley,Canada,Choco Coated Almonds,2022-05-11,5873.0,249,5,23.586345381526105
+Ches Bonnell,India,50% Dark Bites,2022-04-15,11298.0,313,4,36.09584664536741
+Oby Sorrel,Canada,Peanut Butter Cubes,2022-06-07,12425.0,167,6,74.40119760479043
+Oby Sorrel,UK,White Choc,2022-06-27,1715.0,286,6,5.996503496503497
+Barr Faughny,India,After Nines,2022-07-29,8190.0,109,7,75.13761467889908
+Wilone O'Kielt,Canada,Smooth Sliky Salty,2022-06-02,4991.0,166,6,30.066265060240966
+Rafaelita Blaksland,India,Mint Chip Choco,2022-01-26,15491.0,85,1,182.24705882352941
+Rafaelita Blaksland,Canada,99% Dark & Pure,2022-03-02,5096.0,142,3,35.88732394366197
+Van Tuxwell,Australia,70% Dark Bites,2022-01-10,7063.0,104,1,67.91346153846153
+Beverie Moffet,USA,70% Dark Bites,2022-06-27,2275.0,115,6,19.782608695652176
+Barr Faughny,Canada,Orange Choco,2022-06-30,7602.0,18,6,422.3333333333333
+Roddy Speechley,Australia,85% Dark Bars,2022-07-08,4200.0,80,7,52.5
+Oby Sorrel,India,Spicy Special Slims,2022-06-08,11137.0,88,6,126.55681818181819
+Jan Morforth,UK,Manuka Honey Choco,2022-08-18,3388.0,212,8,15.981132075471699
+Kaine Padly,Australia,After Nines,2022-04-08,6832.0,306,4,22.326797385620914
+Wilone O'Kielt,Canada,Fruit & Nut Bars,2022-08-08,3437.0,181,8,18.988950276243095
+Wilone O'Kielt,UK,Milk Bars,2022-08-26,301.0,65,8,4.630769230769231
+Oby Sorrel,Canada,Fruit & Nut Bars,2022-01-14,1869.0,158,1,11.829113924050633
+Dennison Crosswaite,USA,Baker's Choco Chips,2022-08-11,17465.0,271,8,64.44649446494465
+Madelene Upcott,USA,Almond Choco,2022-05-31,10143.0,24,5,422.625
+Van Tuxwell,New Zealand,50% Dark Bites,2022-07-11,3626.0,10,7,362.6
+Karlen McCaffrey,Canada,Caramel Stuffed Bars,2022-03-02,3346.0,304,3,11.006578947368421
+Madelene Upcott,Australia,Raspberry Choco,2022-07-13,6321.0,88,7,71.82954545454545
+Rafaelita Blaksland,UK,Spicy Special Slims,2022-08-03,9345.0,133,8,70.26315789473684
+Curtice Advani,UK,Peanut Butter Cubes,2022-03-01,15008.0,165,3,90.95757575757575
+Kelci Walkden,New Zealand,White Choc,2022-04-13,7609.0,150,4,50.72666666666667
+Beverie Moffet,Canada,Fruit & Nut Bars,2022-02-14,10332.0,180,2,57.4
+Mallorie Waber,India,White Choc,2022-07-26,819.0,213,7,3.8450704225352115
+Brien Boise,UK,Drinking Coco,2022-01-27,5754.0,133,1,43.26315789473684
+Jehu Rudeforth,India,Peanut Butter Cubes,2022-04-14,28.0,446,4,0.06278026905829596
+Oby Sorrel,USA,Almond Choco,2022-05-19,6440.0,141,5,45.673758865248224
+Husein Augar,India,Eclairs,2022-02-09,4956.0,58,2,85.44827586206897
+Brien Boise,UK,Spicy Special Slims,2022-05-25,2352.0,58,5,40.55172413793103
+Oby Sorrel,Australia,Manuka Honey Choco,2022-01-26,3906.0,76,1,51.39473684210526
+Beverie Moffet,India,White Choc,2022-07-04,1813.0,296,7,6.125
+Ches Bonnell,India,Almond Choco,2022-04-13,11788.0,73,4,161.4794520547945
+Gigi Bohling,Australia,Smooth Sliky Salty,2022-01-25,5768.0,119,1,48.470588235294116
+Camilla Castle,USA,85% Dark Bars,2022-04-25,2401.0,78,4,30.78205128205128
+Camilla Castle,USA,Eclairs,2022-06-10,4515.0,392,6,11.517857142857142
+Madelene Upcott,New Zealand,White Choc,2022-08-22,10794.0,51,8,211.64705882352942
+Van Tuxwell,India,After Nines,2022-06-27,13706.0,207,6,66.21256038647343
+Husein Augar,India,Orange Choco,2022-06-30,4361.0,40,6,109.025
+Jehu Rudeforth,India,Almond Choco,2022-08-30,10122.0,100,8,101.22
+Karlen McCaffrey,Australia,Raspberry Choco,2022-08-23,994.0,57,8,17.43859649122807
+Camilla Castle,New Zealand,99% Dark & Pure,2022-08-26,2268.0,42,8,54.0
+Gigi Bohling,Australia,Orange Choco,2022-03-09,574.0,156,3,3.6794871794871793
+Kelci Walkden,UK,Drinking Coco,2022-04-20,1792.0,23,4,77.91304347826087
+Mallorie Waber,Canada,Caramel Stuffed Bars,2022-06-10,4844.0,539,6,8.987012987012987
+Husein Augar,Australia,Organic Choco Syrup,2022-02-08,938.0,158,2,5.936708860759493
+Brien Boise,Australia,White Choc,2022-08-25,4879.0,22,8,221.77272727272728
+Dotty Strutley,India,Peanut Butter Cubes,2022-02-16,9107.0,73,2,124.75342465753425
+Dennison Crosswaite,UK,99% Dark & Pure,2022-05-30,12187.0,27,5,451.3703703703704
+Gigi Bohling,New Zealand,50% Dark Bites,2022-06-29,5670.0,64,6,88.59375
+Gigi Bohling,USA,Milk Bars,2022-06-16,476.0,133,6,3.5789473684210527
+Brien Boise,UK,Caramel Stuffed Bars,2022-03-04,2681.0,149,3,17.993288590604028
+Curtice Advani,New Zealand,Peanut Butter Cubes,2022-03-15,1533.0,434,3,3.532258064516129
+Curtice Advani,New Zealand,50% Dark Bites,2022-01-27,9765.0,85,1,114.88235294117646
+Beverie Moffet,Canada,Drinking Coco,2022-07-05,994.0,118,7,8.423728813559322
+Barr Faughny,USA,Caramel Stuffed Bars,2022-03-29,3318.0,299,3,11.096989966555183
+Mallorie Waber,Canada,Almond Choco,2022-05-12,4214.0,35,5,120.4
+Oby Sorrel,USA,Drinking Coco,2022-03-11,7714.0,44,3,175.3181818181818
+Brien Boise,New Zealand,Eclairs,2022-07-11,4690.0,299,7,15.68561872909699
+Gunar Cockshoot,New Zealand,Choco Coated Almonds,2022-08-01,13062.0,62,8,210.67741935483872
+Gunar Cockshoot,UK,Spicy Special Slims,2022-02-16,12488.0,200,2,62.44
+Curtice Advani,USA,After Nines,2022-04-13,14147.0,235,4,60.2
+Oby Sorrel,India,Choco Coated Almonds,2022-02-14,49.0,363,2,0.1349862258953168
+Ches Bonnell,Australia,Peanut Butter Cubes,2022-03-14,10199.0,68,3,149.98529411764707
+Oby Sorrel,Australia,Spicy Special Slims,2022-04-26,11389.0,26,4,438.03846153846155
+Jehu Rudeforth,Canada,Manuka Honey Choco,2022-04-05,3584.0,200,4,17.92
+Camilla Castle,Canada,Drinking Coco,2022-03-03,12481.0,264,3,47.27651515151515
+Kaine Padly,USA,Spicy Special Slims,2022-06-13,2107.0,175,6,12.04
+Marney O'Breen,New Zealand,70% Dark Bites,2022-02-14,8603.0,352,2,24.44034090909091
+Roddy Speechley,New Zealand,99% Dark & Pure,2022-04-18,7483.0,183,4,40.89071038251366
+Oby Sorrel,New Zealand,85% Dark Bars,2022-02-01,3381.0,417,2,8.107913669064748
+Dotty Strutley,New Zealand,Orange Choco,2022-08-04,2030.0,146,8,13.904109589041095
+Andria Kimpton,New Zealand,Almond Choco,2022-04-05,6559.0,158,4,41.5126582278481
+Karlen McCaffrey,Australia,99% Dark & Pure,2022-01-26,10822.0,168,1,64.41666666666667
+Kaine Padly,UK,After Nines,2022-01-21,18697.0,176,1,106.23295454545455
+Kaine Padly,Canada,After Nines,2022-08-22,5845.0,172,8,33.98255813953488
+Kaine Padly,UK,Drinking Coco,2022-01-27,2317.0,224,1,10.34375
+Rafaelita Blaksland,UK,50% Dark Bites,2022-02-16,10150.0,68,2,149.26470588235293
+Dotty Strutley,USA,Raspberry Choco,2022-01-03,3437.0,46,1,74.71739130434783
+Karlen McCaffrey,USA,White Choc,2022-08-24,4592.0,2,8,2296.0
+Oby Sorrel,USA,Spicy Special Slims,2022-02-07,5691.0,417,2,13.647482014388489
+Mallorie Waber,Australia,Smooth Sliky Salty,2022-02-11,4158.0,109,2,38.14678899082569
+Kaine Padly,Canada,Organic Choco Syrup,2022-03-29,5684.0,81,3,70.17283950617283
+Marney O'Breen,USA,Peanut Butter Cubes,2022-06-15,693.0,350,6,1.98
+Dennison Crosswaite,UK,Smooth Sliky Salty,2022-04-26,546.0,142,4,3.8450704225352115
+Brien Boise,Australia,Organic Choco Syrup,2022-07-15,4263.0,264,7,16.147727272727273
+Beverie Moffet,India,Organic Choco Syrup,2022-06-23,1036.0,20,6,51.8
+Dennison Crosswaite,Australia,Baker's Choco Chips,2022-01-11,13846.0,421,1,32.888361045130644
+Beverie Moffet,UK,50% Dark Bites,2022-02-09,2499.0,271,2,9.22140221402214
+Van Tuxwell,UK,Almond Choco,2022-06-06,10689.0,204,6,52.39705882352941
+Dotty Strutley,UK,Caramel Stuffed Bars,2022-08-10,5768.0,235,8,24.54468085106383
+Wilone O'Kielt,Australia,Smooth Sliky Salty,2022-01-04,2226.0,46,1,48.391304347826086
+Andria Kimpton,Canada,70% Dark Bites,2022-04-08,10262.0,15,4,684.1333333333333
+Barr Faughny,UK,Milk Bars,2022-03-02,3864.0,430,3,8.986046511627906
+Van Tuxwell,Canada,Drinking Coco,2022-06-15,4900.0,709,6,6.91114245416079
+Jehu Rudeforth,Australia,After Nines,2022-02-14,5250.0,47,2,111.70212765957447
+Husein Augar,UK,After Nines,2022-07-05,3507.0,380,7,9.228947368421053
+Barr Faughny,India,Mint Chip Choco,2022-01-12,7413.0,465,1,15.941935483870967
+Curtice Advani,India,Mint Chip Choco,2022-03-03,8155.0,96,3,84.94791666666667
+Jehu Rudeforth,New Zealand,Milk Bars,2022-05-18,2478.0,188,5,13.180851063829786
+Gunar Cockshoot,India,Caramel Stuffed Bars,2022-07-28,2471.0,202,7,12.232673267326733
+Curtice Advani,UK,Manuka Honey Choco,2022-02-07,1666.0,106,2,15.716981132075471
+Andria Kimpton,India,Orange Choco,2022-05-30,301.0,421,5,0.7149643705463183
+Mallorie Waber,Australia,Raspberry Choco,2022-04-25,8400.0,27,4,311.1111111111111
+Beverie Moffet,Canada,85% Dark Bars,2022-02-16,6139.0,45,2,136.42222222222222
+Kelci Walkden,Australia,Drinking Coco,2022-05-04,1288.0,60,5,21.466666666666665
+Van Tuxwell,Canada,70% Dark Bites,2022-06-02,7077.0,77,6,91.9090909090909
+Dennison Crosswaite,USA,Caramel Stuffed Bars,2022-07-11,2317.0,464,7,4.993534482758621
+Beverie Moffet,New Zealand,Spicy Special Slims,2022-06-07,63.0,60,6,1.05
+Jan Morforth,UK,Almond Choco,2022-07-06,9744.0,157,7,62.06369426751592
+Husein Augar,India,Raspberry Choco,2022-06-15,9954.0,154,6,64.63636363636364
+Dotty Strutley,India,Mint Chip Choco,2022-04-14,1260.0,239,4,5.2719665271966525
+Camilla Castle,India,Drinking Coco,2022-08-08,469.0,163,8,2.8773006134969323
+Marney O'Breen,UK,Drinking Coco,2022-03-29,973.0,28,3,34.75
+Roddy Speechley,Australia,Organic Choco Syrup,2022-07-04,3647.0,76,7,47.98684210526316
+Ches Bonnell,India,99% Dark & Pure,2022-02-16,455.0,96,2,4.739583333333333
+Rafaelita Blaksland,Canada,Spicy Special Slims,2022-05-02,2520.0,156,5,16.153846153846153
+Van Tuxwell,India,Eclairs,2022-07-21,10500.0,106,7,99.05660377358491
+Gunar Cockshoot,Australia,99% Dark & Pure,2022-08-18,7952.0,235,8,33.838297872340426
+Kaine Padly,USA,85% Dark Bars,2022-06-22,483.0,259,6,1.864864864864865
+Camilla Castle,UK,Peanut Butter Cubes,2022-07-19,4872.0,126,7,38.666666666666664
+Madelene Upcott,UK,Peanut Butter Cubes,2022-08-12,7756.0,85,8,91.24705882352941
+Madelene Upcott,USA,Choco Coated Almonds,2022-06-07,5446.0,132,6,41.25757575757576
+Marney O'Breen,Canada,Peanut Butter Cubes,2022-03-08,6594.0,91,3,72.46153846153847
+Ches Bonnell,Australia,Choco Coated Almonds,2022-04-08,1470.0,167,4,8.802395209580839
+Curtice Advani,Canada,Eclairs,2022-05-06,721.0,203,5,3.5517241379310347
+Roddy Speechley,India,Drinking Coco,2022-05-31,4494.0,11,5,408.54545454545456
+Van Tuxwell,Australia,Mint Chip Choco,2022-01-13,2674.0,295,1,9.064406779661017
+Dennison Crosswaite,USA,70% Dark Bites,2022-03-15,658.0,77,3,8.545454545454545
+Andria Kimpton,Canada,Peanut Butter Cubes,2022-02-16,1127.0,319,2,3.5329153605015673
+Gigi Bohling,USA,70% Dark Bites,2022-01-14,7364.0,196,1,37.57142857142857
+Rafaelita Blaksland,Australia,White Choc,2022-03-21,6818.0,102,3,66.84313725490196
+Roddy Speechley,Canada,Drinking Coco,2022-05-17,6776.0,312,5,21.71794871794872
+Camilla Castle,New Zealand,85% Dark Bars,2022-08-08,15099.0,55,8,274.5272727272727
+Madelene Upcott,Canada,Milk Bars,2022-04-26,3612.0,82,4,44.048780487804876
+Madelene Upcott,Australia,70% Dark Bites,2022-04-15,3710.0,260,4,14.26923076923077
+Oby Sorrel,Canada,Eclairs,2022-05-19,6111.0,591,5,10.34010152284264
+Dennison Crosswaite,Canada,Drinking Coco,2022-01-10,2702.0,24,1,112.58333333333333
+Mallorie Waber,New Zealand,After Nines,2022-05-04,483.0,228,5,2.1184210526315788
+Roddy Speechley,Canada,White Choc,2022-04-05,5887.0,268,4,21.96641791044776
+Andria Kimpton,India,After Nines,2022-01-17,952.0,68,1,14.0
+Roddy Speechley,India,Spicy Special Slims,2022-03-22,10647.0,173,3,61.543352601156066
+Dotty Strutley,Australia,White Choc,2022-07-05,6055.0,93,7,65.10752688172043
+Oby Sorrel,Canada,Orange Choco,2022-04-27,8757.0,338,4,25.90828402366864
+Kaine Padly,Canada,Almond Choco,2022-08-12,6055.0,73,8,82.94520547945206
+Jan Morforth,UK,Baker's Choco Chips,2022-03-11,721.0,251,3,2.8725099601593627
+Jehu Rudeforth,UK,Fruit & Nut Bars,2022-05-13,8589.0,229,5,37.506550218340614
+Dennison Crosswaite,USA,Smooth Sliky Salty,2022-05-12,11781.0,91,5,129.46153846153845
+Brien Boise,USA,Raspberry Choco,2022-01-12,672.0,194,1,3.463917525773196
+Madelene Upcott,New Zealand,Milk Bars,2022-03-29,12558.0,403,3,31.161290322580644
+Roddy Speechley,India,50% Dark Bites,2022-03-14,8337.0,12,3,694.75
+Barr Faughny,New Zealand,99% Dark & Pure,2022-05-24,8134.0,195,5,41.712820512820514
+Dennison Crosswaite,Canada,Organic Choco Syrup,2022-01-28,8491.0,75,1,113.21333333333334
+Beverie Moffet,India,Almond Choco,2022-05-24,3066.0,96,5,31.9375
+Brien Boise,Australia,Peanut Butter Cubes,2022-08-19,301.0,205,8,1.4682926829268292
+Karlen McCaffrey,Australia,Spicy Special Slims,2022-05-17,4410.0,323,5,13.653250773993808
+Jehu Rudeforth,USA,White Choc,2022-06-07,6559.0,119,6,55.11764705882353
+Ches Bonnell,Canada,Organic Choco Syrup,2022-07-26,574.0,217,7,2.6451612903225805
+Dotty Strutley,India,Eclairs,2022-07-28,2086.0,384,7,5.432291666666667
+Karlen McCaffrey,India,70% Dark Bites,2022-05-23,5075.0,344,5,14.752906976744185
